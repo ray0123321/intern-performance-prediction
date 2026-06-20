@@ -1,0 +1,1001 @@
+Intern_ID,Name,Department,Attendance_Rate,Task_Completion_Rate,Average_Task_Completion_Time,Missed_Deadlines,Support_Tickets_Raised,Feedback_Rating,Performance_Score,Performance_Category
+INT-0001,Aria Lewis,Data Science,0.838,0.842,17.1,3,5,3.38,71.63,Average
+INT-0002,Amelia Davis,Data Science,0.846,0.835,19.9,1,8,3.51,74.38,Average
+INT-0003,Abigail Hill,Software Engineering,0.956,0.769,26.1,2,5,3.36,70.32,Average
+INT-0004,Evelyn Thompson,Marketing,0.804,0.586,22.9,7,7,1.87,46.3,Struggling
+INT-0005,Mia Hernandez,Data Science,0.9,0.708,16.9,3,11,4.29,75.21,Average
+INT-0006,Daniel Scott,Product Management,0.855,0.755,10.1,3,8,3.77,69.37,Average
+INT-0007,Owen White,Marketing,0.925,0.782,13.2,1,6,3.86,74.27,Average
+INT-0008,Olivia Perez,Software Engineering,0.873,0.68,22.2,1,3,3.49,67.17,Average
+INT-0009,Liam White,Marketing,0.972,0.908,12.7,0,18,4.96,88.52,Excelling
+INT-0010,Jackson Nguyen,Software Engineering,0.905,0.86,27.5,1,9,4.06,74.67,Average
+INT-0011,Liam Lee,Marketing,0.821,0.821,11.6,3,4,3.97,78.64,Average
+INT-0012,Madison Lopez,Marketing,0.926,0.753,17.5,1,4,3.97,78.53,Average
+INT-0013,Ethan Harris,Software Engineering,0.976,0.979,23.9,0,20,4.42,91.16,Excelling
+INT-0014,Sofia Ramirez,Data Science,0.642,0.463,33.2,5,4,2.43,48.38,Struggling
+INT-0015,Alexander Anderson,Software Engineering,0.98,0.94,21.9,1,5,4.34,83.8,Excelling
+INT-0016,Olivia Torres,Software Engineering,0.994,0.991,21.4,1,7,5.0,90.45,Excelling
+INT-0017,Sophia Lee,Data Science,0.926,0.676,20.4,4,3,3.57,67.02,Average
+INT-0018,Isabella Hill,Data Science,0.928,0.858,18.0,3,3,3.41,77.99,Average
+INT-0019,Mason Brown,Design,0.984,0.904,17.1,0,15,4.34,84.27,Excelling
+INT-0020,Elizabeth Wilson,Data Science,0.911,0.675,20.4,1,7,3.81,73.31,Average
+INT-0021,Isabella Sanchez,Software Engineering,0.993,0.991,22.1,1,9,4.56,90.47,Excelling
+INT-0022,Liam Martin,Marketing,0.99,0.932,8.2,0,7,4.36,87.28,Excelling
+INT-0023,Logan Miller,Software Engineering,0.879,0.696,25.2,2,10,3.57,65.34,Average
+INT-0024,Elijah Wright,Design,0.951,0.689,26.6,3,10,3.87,70.34,Average
+INT-0025,Lucas Taylor,Marketing,0.973,0.982,8.5,0,8,4.96,92.85,Excelling
+INT-0026,Mateo Flores,Product Management,0.869,0.857,18.3,1,6,3.57,77.67,Average
+INT-0027,Noah Johnson,Software Engineering,0.733,0.474,35.9,8,6,1.89,42.33,Struggling
+INT-0028,Oliver Brown,Data Science,0.765,0.389,34.7,7,4,1.48,35.14,Struggling
+INT-0029,Avery Moore,Data Science,0.857,0.709,25.7,3,10,4.12,73.66,Average
+INT-0030,Jacob King,Product Management,0.998,0.934,10.5,0,13,4.44,86.88,Excelling
+INT-0031,James Scott,Software Engineering,0.97,0.965,21.3,0,18,4.49,81.82,Excelling
+INT-0032,Lucas Walker,Software Engineering,0.883,0.857,25.4,4,8,3.41,72.51,Average
+INT-0033,Amelia Davis,Design,0.913,0.815,17.5,2,5,4.03,78.16,Average
+INT-0034,Lucas Thompson,Data Science,0.947,0.833,27.6,4,3,4.03,74.34,Average
+INT-0035,Owen Lee,Data Science,0.96,0.905,15.0,1,19,4.76,86.54,Excelling
+INT-0036,Alexander Moore,Software Engineering,0.876,0.85,20.7,3,6,4.19,79.38,Average
+INT-0037,Daniel Sanchez,Design,0.864,0.8,12.9,1,4,3.5,73.94,Average
+INT-0038,Elizabeth Lewis,Software Engineering,0.846,0.709,23.3,1,6,3.67,66.5,Average
+INT-0039,Amelia Smith,Product Management,0.837,0.811,16.1,2,12,3.78,76.83,Average
+INT-0040,Elizabeth Miller,Product Management,0.972,0.952,11.5,0,9,4.6,91.98,Excelling
+INT-0041,Isabella White,Software Engineering,0.87,0.632,24.2,3,6,3.44,63.6,Average
+INT-0042,Emma Davis,Marketing,0.901,0.648,13.9,4,9,4.16,67.78,Average
+INT-0043,Daniel Hernandez,Software Engineering,0.918,0.727,22.7,4,3,3.82,72.6,Average
+INT-0044,Harper Davis,Software Engineering,0.963,0.91,20.0,1,17,4.85,85.77,Excelling
+INT-0045,Scarlett Wright,Product Management,0.57,0.416,26.3,10,5,1.38,35.67,Struggling
+INT-0046,Madison Jones,Design,0.852,0.853,21.1,4,5,4.06,80.78,Excelling
+INT-0047,Aria Ramirez,Marketing,0.912,0.758,12.6,2,13,3.31,67.67,Average
+INT-0048,Sophia Rodriguez,Data Science,0.99,0.947,21.3,1,13,4.47,84.39,Excelling
+INT-0049,Elijah Lopez,Software Engineering,0.824,0.823,28.9,2,9,3.46,70.21,Average
+INT-0050,Sebastian Allen,Software Engineering,0.581,0.309,42.4,10,5,2.25,37.54,Struggling
+INT-0051,Emily White,Software Engineering,0.906,0.686,25.1,2,12,3.84,77.31,Average
+INT-0052,Victoria Wright,Software Engineering,0.935,0.833,30.6,1,10,3.73,75.24,Average
+INT-0053,Owen Perez,Software Engineering,0.593,0.317,44.7,9,1,2.31,32.74,Struggling
+INT-0054,Sofia Wright,Data Science,0.993,0.923,17.2,0,18,4.94,88.8,Excelling
+INT-0055,Emma Wright,Software Engineering,0.846,0.656,25.5,1,13,3.83,67.04,Average
+INT-0056,Victoria Wilson,Software Engineering,0.929,0.692,23.2,4,8,3.42,68.58,Average
+INT-0057,Olivia Smith,Data Science,0.915,0.64,18.6,2,12,3.66,69.09,Average
+INT-0058,Ava Sanchez,Product Management,0.951,0.701,10.6,3,4,3.47,68.19,Average
+INT-0059,Lucas Hill,Software Engineering,0.956,0.766,23.6,1,9,3.99,73.8,Average
+INT-0060,Sofia Rodriguez,Design,0.977,0.894,14.5,0,19,4.73,86.4,Excelling
+INT-0061,Amelia Anderson,Design,0.913,0.64,15.7,4,5,3.59,66.79,Average
+INT-0062,Jacob Gonzalez,Software Engineering,0.876,0.837,26.7,1,3,4.1,77.02,Average
+INT-0063,Levi Hill,Product Management,0.946,0.87,14.8,4,8,3.69,76.73,Average
+INT-0064,Levi Brown,Marketing,0.915,0.791,12.6,3,6,3.28,73.76,Average
+INT-0065,Jackson Torres,Marketing,0.7,0.309,23.7,8,5,3.01,44.7,Struggling
+INT-0066,Emily Hill,Data Science,0.851,0.755,20.4,3,8,3.98,71.84,Average
+INT-0067,Amelia Lewis,Data Science,0.973,0.996,17.4,0,17,4.48,85.82,Excelling
+INT-0068,Mateo Gonzalez,Data Science,0.937,0.633,19.6,3,12,3.71,67.72,Average
+INT-0069,Levi Miller,Data Science,0.864,0.694,22.3,2,4,3.3,66.96,Average
+INT-0070,Ethan Ramirez,Marketing,0.962,0.974,8.8,1,15,4.58,85.49,Excelling
+INT-0071,Liam Garcia,Marketing,0.791,0.511,19.3,6,5,1.22,42.23,Struggling
+INT-0072,Logan Ramirez,Data Science,0.88,0.719,23.8,4,12,4.21,75.12,Average
+INT-0073,Michael Robinson,Product Management,0.938,0.746,15.9,1,12,3.77,75.28,Average
+INT-0074,Mia Ramirez,Software Engineering,0.9,0.705,29.3,3,12,3.24,66.3,Average
+INT-0075,Elizabeth Hill,Software Engineering,0.552,0.613,31.9,8,1,3.13,54.9,Average
+INT-0076,Madison Smith,Product Management,0.747,0.411,22.1,10,3,2.54,44.61,Struggling
+INT-0077,Sofia Gonzalez,Software Engineering,0.953,0.724,26.7,3,13,4.06,71.68,Average
+INT-0078,Olivia Hill,Software Engineering,0.991,1.0,21.0,1,5,4.43,90.15,Excelling
+INT-0079,Oliver Davis,Software Engineering,0.88,0.699,27.7,2,5,3.42,68.64,Average
+INT-0080,Sofia Rodriguez,Software Engineering,0.944,0.729,27.5,3,11,3.75,69.37,Average
+INT-0081,Victoria Allen,Design,0.593,0.355,29.9,5,2,2.04,35.52,Struggling
+INT-0082,Daniel Anderson,Marketing,0.946,0.642,18.4,3,11,3.63,66.77,Average
+INT-0083,Levi Young,Design,0.827,0.662,19.9,2,5,3.57,68.07,Average
+INT-0084,Daniel Lopez,Marketing,0.969,0.98,10.3,0,21,4.96,90.87,Excelling
+INT-0085,Aria Johnson,Data Science,0.969,0.984,17.6,1,15,4.95,91.47,Excelling
+INT-0086,Olivia Torres,Software Engineering,0.879,0.623,25.6,3,12,4.14,72.0,Average
+INT-0087,Harper Johnson,Marketing,0.998,0.974,7.9,0,20,4.52,89.46,Excelling
+INT-0088,Liam Ramirez,Software Engineering,0.738,0.417,28.9,10,2,2.33,43.92,Struggling
+INT-0089,Emily Torres,Design,0.829,0.759,19.4,4,9,3.82,72.66,Average
+INT-0090,Levi Allen,Product Management,0.838,0.753,17.7,4,13,3.41,66.4,Average
+INT-0091,Emma Jackson,Software Engineering,0.992,0.907,21.3,0,12,4.46,83.46,Excelling
+INT-0092,Liam Sanchez,Design,0.95,0.645,22.8,1,7,3.7,70.67,Average
+INT-0093,Levi Garcia,Product Management,0.832,0.675,13.5,1,6,4.03,72.12,Average
+INT-0094,Levi Brown,Marketing,0.98,0.933,6.1,1,19,4.53,88.03,Excelling
+INT-0095,Mia Taylor,Software Engineering,0.693,0.352,39.7,9,3,2.34,39.67,Struggling
+INT-0096,Jack White,Data Science,0.948,0.762,20.6,3,6,4.01,76.77,Average
+INT-0097,Ava King,Data Science,0.877,0.653,25.0,2,6,3.39,66.34,Average
+INT-0098,Oliver Perez,Software Engineering,0.902,0.708,22.2,3,8,4.08,73.41,Average
+INT-0099,Mia Thomas,Software Engineering,0.856,0.85,27.2,4,11,4.19,78.87,Average
+INT-0100,Madison Rodriguez,Product Management,0.852,0.727,11.6,3,11,3.46,72.71,Average
+INT-0101,Oliver Thomas,Software Engineering,0.84,0.762,26.6,1,6,3.32,72.98,Average
+INT-0102,Avery Williams,Marketing,0.986,0.944,11.5,1,16,4.36,85.19,Excelling
+INT-0103,Michael Scott,Design,0.831,0.878,19.6,3,6,3.37,77.71,Average
+INT-0104,Evelyn Sanchez,Design,0.814,0.554,28.3,5,5,2.52,50.94,Average
+INT-0105,Olivia Jackson,Software Engineering,0.941,0.695,21.9,2,13,3.71,74.43,Average
+INT-0106,Michael Young,Design,0.878,0.731,20.2,1,9,3.56,69.25,Average
+INT-0107,Sophia Allen,Software Engineering,0.951,0.799,29.1,3,7,4.11,75.58,Average
+INT-0108,Owen Hill,Software Engineering,0.929,0.624,22.9,3,3,4.1,70.06,Average
+INT-0109,Mason Flores,Marketing,0.945,0.878,11.3,4,7,3.52,74.44,Average
+INT-0110,Emma Hernandez,Data Science,0.927,0.686,25.2,4,5,4.15,71.91,Average
+INT-0111,Logan Harris,Data Science,0.838,0.875,21.4,1,5,3.94,75.82,Average
+INT-0112,Emily Walker,Marketing,0.865,0.796,11.4,2,3,3.85,72.86,Average
+INT-0113,Jackson Wright,Software Engineering,0.916,0.77,26.8,2,11,3.67,71.8,Average
+INT-0114,Sophia Thomas,Software Engineering,0.823,0.741,24.1,1,10,4.24,77.46,Average
+INT-0115,Jacob Johnson,Data Science,0.925,0.677,22.5,4,8,3.27,65.09,Average
+INT-0116,Emma Lopez,Product Management,0.837,0.802,12.8,4,4,3.32,72.17,Average
+INT-0117,Ava Torres,Marketing,0.846,0.774,13.0,1,12,3.65,71.44,Average
+INT-0118,Levi Rodriguez,Software Engineering,0.961,0.89,24.2,1,11,4.48,80.66,Excelling
+INT-0119,Scarlett Jackson,Data Science,0.908,0.731,14.6,4,8,3.8,72.9,Average
+INT-0120,Alexander Williams,Software Engineering,0.861,0.793,27.7,1,7,4.26,79.84,Average
+INT-0121,Michael White,Software Engineering,0.983,0.948,23.9,1,18,4.65,87.24,Excelling
+INT-0122,Madison White,Product Management,0.833,0.776,12.1,4,12,3.58,72.89,Average
+INT-0123,Mia Davis,Software Engineering,0.877,0.657,28.8,4,8,3.99,71.36,Average
+INT-0124,Mateo Nguyen,Software Engineering,0.894,0.801,23.1,1,3,4.19,77.16,Average
+INT-0125,Owen Martin,Marketing,0.937,0.78,12.0,3,13,3.84,74.93,Average
+INT-0126,Scarlett Harris,Marketing,0.963,0.991,8.4,0,18,4.53,90.66,Excelling
+INT-0127,Scarlett Harris,Marketing,0.882,0.631,16.9,1,9,3.95,71.55,Average
+INT-0128,Avery Moore,Software Engineering,0.982,0.921,18.5,1,21,4.39,81.96,Excelling
+INT-0129,Mason Johnson,Software Engineering,0.936,0.859,30.9,1,13,3.91,77.48,Average
+INT-0130,Scarlett Thomas,Software Engineering,0.876,0.81,25.1,3,13,4.06,75.16,Average
+INT-0131,Mateo Allen,Software Engineering,0.55,0.528,38.5,7,6,1.91,40.12,Struggling
+INT-0132,Noah Allen,Marketing,0.822,0.76,15.6,3,6,4.14,74.29,Average
+INT-0133,Lucas Lee,Product Management,0.899,0.754,14.5,1,8,3.29,68.17,Average
+INT-0134,Michael Davis,Product Management,0.987,0.999,8.8,1,5,4.46,86.33,Excelling
+INT-0135,Sophia Williams,Product Management,0.864,0.645,17.7,3,8,3.39,65.64,Average
+INT-0136,Harper Allen,Data Science,0.882,0.758,20.5,3,6,4.16,76.55,Average
+INT-0137,Benjamin Perez,Marketing,0.902,0.831,11.8,3,3,3.56,73.87,Average
+INT-0138,Ethan Robinson,Data Science,0.876,0.795,24.6,1,5,3.95,72.95,Average
+INT-0139,Jack Nguyen,Data Science,0.871,0.812,22.4,4,6,3.93,72.53,Average
+INT-0140,Elijah Clark,Data Science,0.918,0.816,26.1,2,5,4.16,78.13,Average
+INT-0141,Sofia King,Software Engineering,0.922,0.781,25.8,4,11,3.41,73.06,Average
+INT-0142,Abigail Robinson,Data Science,0.86,0.735,20.0,2,13,3.88,73.73,Average
+INT-0143,Madison Ramirez,Design,0.847,0.653,18.8,4,5,4.26,73.61,Average
+INT-0144,Madison Jones,Software Engineering,0.979,0.95,21.1,1,20,4.68,85.32,Excelling
+INT-0145,Evelyn Brown,Software Engineering,0.964,0.95,20.8,1,15,4.68,87.08,Excelling
+INT-0146,Scarlett Taylor,Data Science,0.909,0.833,24.5,3,5,3.25,72.91,Average
+INT-0147,Logan Robinson,Product Management,0.917,0.686,19.5,2,3,3.54,66.21,Average
+INT-0148,Avery Garcia,Marketing,0.999,0.945,9.5,0,11,4.39,86.21,Excelling
+INT-0149,Scarlett Torres,Marketing,0.91,0.741,11.1,2,8,3.41,72.93,Average
+INT-0150,Daniel Lewis,Software Engineering,0.982,0.923,21.7,1,20,4.94,88.77,Excelling
+INT-0151,Ella Wright,Marketing,0.828,0.819,15.5,1,6,3.97,74.41,Average
+INT-0152,Madison Lee,Software Engineering,0.915,0.723,26.8,2,12,4.03,69.47,Average
+INT-0153,Levi Thompson,Product Management,0.976,0.992,12.4,0,15,4.48,91.74,Excelling
+INT-0154,Madison Williams,Marketing,0.999,0.925,11.3,0,5,4.34,82.13,Excelling
+INT-0155,Mason Harris,Software Engineering,0.891,0.662,22.7,1,5,3.92,71.75,Average
+INT-0156,Ella Williams,Software Engineering,0.883,0.712,24.5,3,10,3.64,67.91,Average
+INT-0157,Owen White,Software Engineering,0.958,0.62,21.9,1,8,3.88,71.94,Average
+INT-0158,Levi Perez,Data Science,0.725,0.32,36.6,6,7,2.83,42.12,Struggling
+INT-0159,Emily Johnson,Software Engineering,0.911,0.868,20.0,2,11,3.37,79.26,Average
+INT-0160,Sofia Johnson,Marketing,0.904,0.771,10.2,4,3,3.64,73.6,Average
+INT-0161,Jacob Taylor,Data Science,0.965,0.927,17.0,0,8,4.41,86.66,Excelling
+INT-0162,Owen Allen,Software Engineering,0.849,0.635,27.7,2,4,3.81,65.46,Average
+INT-0163,Isabella Hill,Software Engineering,0.942,0.77,24.4,3,6,3.58,71.22,Average
+INT-0164,Avery Sanchez,Software Engineering,0.696,0.325,34.5,10,1,2.33,38.64,Struggling
+INT-0165,Scarlett Harris,Design,0.875,0.697,17.0,3,13,3.36,70.97,Average
+INT-0166,Daniel Gonzalez,Software Engineering,0.881,0.775,26.5,4,12,3.29,68.77,Average
+INT-0167,Sophia Scott,Marketing,0.886,0.751,10.3,2,13,3.42,72.3,Average
+INT-0168,Michael Smith,Product Management,0.931,0.858,11.2,2,7,3.6,77.83,Average
+INT-0169,Elijah Thomas,Marketing,0.968,0.961,13.4,1,17,4.53,88.87,Excelling
+INT-0170,Lucas Lopez,Design,0.976,0.952,14.8,0,9,4.86,87.23,Excelling
+INT-0171,Emily Anderson,Data Science,0.879,0.879,24.3,2,3,3.21,76.35,Average
+INT-0172,Logan King,Design,0.966,0.974,14.1,0,13,4.73,88.06,Excelling
+INT-0173,Liam Young,Software Engineering,0.942,0.623,25.6,3,7,3.45,65.19,Average
+INT-0174,Emily Perez,Software Engineering,0.882,0.787,27.4,2,4,3.62,74.59,Average
+INT-0175,Elizabeth Perez,Marketing,0.904,0.855,16.2,1,12,3.62,80.07,Excelling
+INT-0176,Ethan Garcia,Design,0.882,0.633,20.5,4,13,4.1,71.1,Average
+INT-0177,Amelia Torres,Product Management,0.902,0.712,13.6,2,4,4.08,73.25,Average
+INT-0178,Madison Davis,Software Engineering,0.993,0.956,23.9,0,20,4.85,89.37,Excelling
+INT-0179,Ava Hill,Software Engineering,0.941,0.663,18.6,3,9,3.66,69.39,Average
+INT-0180,Noah Garcia,Design,0.979,0.883,15.8,0,9,4.87,87.98,Excelling
+INT-0181,Levi Robinson,Software Engineering,0.927,0.756,24.7,3,12,3.45,67.36,Average
+INT-0182,Scarlett Flores,Product Management,0.831,0.735,15.7,3,12,3.38,70.88,Average
+INT-0183,Alexander Gonzalez,Product Management,0.968,0.926,8.7,0,10,4.34,86.42,Excelling
+INT-0184,Jackson Jackson,Data Science,0.892,0.746,18.0,3,12,3.62,69.59,Average
+INT-0185,Harper Jackson,Data Science,0.84,0.751,23.0,1,10,3.27,67.24,Average
+INT-0186,Logan Sanchez,Data Science,0.9,0.767,17.5,4,7,4.17,75.87,Average
+INT-0187,Victoria Sanchez,Software Engineering,0.563,0.331,34.4,5,6,1.29,29.33,Struggling
+INT-0188,Emily Rodriguez,Design,0.896,0.788,15.6,3,10,3.25,72.05,Average
+INT-0189,Benjamin Smith,Data Science,0.862,0.64,21.5,1,12,3.39,66.2,Average
+INT-0190,Emma King,Design,0.926,0.797,20.4,3,13,3.38,74.46,Average
+INT-0191,Levi Harris,Software Engineering,0.988,0.967,21.0,1,17,4.33,85.86,Excelling
+INT-0192,Owen Smith,Design,0.833,0.694,18.9,3,11,3.94,68.27,Average
+INT-0193,Alexander Hill,Data Science,0.828,0.706,24.2,1,10,4.04,69.32,Average
+INT-0194,Ava Perez,Software Engineering,0.911,0.771,24.2,1,4,3.22,68.72,Average
+INT-0195,Avery Williams,Software Engineering,0.962,0.996,20.8,1,20,4.68,88.24,Excelling
+INT-0196,Benjamin Sanchez,Product Management,0.836,0.748,18.1,4,8,3.39,67.04,Average
+INT-0197,Alexander Torres,Marketing,0.906,0.674,13.8,1,4,3.85,72.08,Average
+INT-0198,Ethan Lewis,Product Management,0.64,0.55,26.0,11,1,2.07,43.55,Struggling
+INT-0199,Lucas Ramirez,Software Engineering,0.725,0.57,38.0,6,6,1.85,46.42,Struggling
+INT-0200,Ava Robinson,Software Engineering,0.998,0.968,19.6,0,15,4.64,87.68,Excelling
+INT-0201,Ava Lopez,Data Science,0.957,0.667,19.7,2,9,4.08,73.96,Average
+INT-0202,Alexander Sanchez,Data Science,0.858,0.81,23.1,4,13,3.61,70.92,Average
+INT-0203,Jacob Lee,Data Science,0.83,0.667,15.8,3,4,4.25,74.53,Average
+INT-0204,Aria Scott,Design,0.911,0.74,17.4,2,9,3.94,75.2,Average
+INT-0205,Madison Robinson,Design,0.983,0.887,12.3,0,17,4.74,87.72,Excelling
+INT-0206,Victoria Thompson,Design,0.965,0.899,16.2,0,12,4.96,88.08,Excelling
+INT-0207,James Jones,Product Management,0.838,0.726,15.0,3,9,3.59,66.67,Average
+INT-0208,Mateo King,Data Science,0.979,0.93,20.4,0,19,4.55,89.19,Excelling
+INT-0209,Ella Martinez,Data Science,0.843,0.743,21.9,1,4,3.81,70.57,Average
+INT-0210,Evelyn Young,Data Science,0.83,0.835,21.7,3,4,3.48,71.92,Average
+INT-0211,Emma Jones,Product Management,0.826,0.802,13.1,1,11,3.56,73.85,Average
+INT-0212,Noah Thomas,Software Engineering,0.931,0.811,24.5,1,3,3.87,75.34,Average
+INT-0213,Daniel Thomas,Data Science,0.839,0.688,30.1,1,11,3.66,70.51,Average
+INT-0214,Liam Ramirez,Software Engineering,0.967,0.918,23.6,0,10,4.59,83.18,Excelling
+INT-0215,Levi Clark,Data Science,0.833,0.703,18.8,3,9,3.32,69.9,Average
+INT-0216,Michael White,Design,0.983,0.887,19.3,1,21,4.32,84.33,Excelling
+INT-0217,Benjamin Wright,Product Management,0.871,0.653,12.8,1,6,3.48,67.61,Average
+INT-0218,Madison Allen,Software Engineering,0.971,0.939,22.6,1,20,4.39,84.21,Excelling
+INT-0219,Victoria Lopez,Design,0.904,0.831,20.8,4,8,3.67,69.26,Average
+INT-0220,Olivia Smith,Marketing,0.948,0.769,9.4,2,10,3.4,71.05,Average
+INT-0221,Madison Flores,Software Engineering,0.855,0.7,23.5,2,7,3.81,69.22,Average
+INT-0222,James Lewis,Software Engineering,0.977,0.954,25.3,0,14,4.36,85.54,Excelling
+INT-0223,Charlotte Lopez,Software Engineering,0.759,0.529,35.1,8,5,2.36,50.53,Average
+INT-0224,Ella Johnson,Software Engineering,0.992,0.882,24.0,0,17,4.75,89.88,Excelling
+INT-0225,Scarlett Thompson,Design,0.932,0.863,16.6,3,11,3.22,73.66,Average
+INT-0226,Harper Sanchez,Data Science,0.944,0.739,21.7,2,4,3.82,73.35,Average
+INT-0227,Elijah Lewis,Design,0.993,0.882,17.6,0,13,4.82,86.18,Excelling
+INT-0228,Jacob Martinez,Software Engineering,0.943,0.633,27.3,1,7,3.45,62.91,Average
+INT-0229,Jacob King,Software Engineering,0.82,0.855,25.0,4,10,3.23,68.42,Average
+INT-0230,Sophia Brown,Data Science,0.878,0.713,19.9,1,6,4.2,73.99,Average
+INT-0231,Mia Lewis,Software Engineering,0.98,0.962,20.8,0,12,4.95,92.2,Excelling
+INT-0232,Mateo Harris,Data Science,0.767,0.327,37.0,6,3,1.97,40.05,Struggling
+INT-0233,Abigail Scott,Design,0.995,0.898,15.5,1,16,4.41,85.13,Excelling
+INT-0234,James Torres,Data Science,0.828,0.667,18.6,2,9,4.26,71.01,Average
+INT-0235,Isabella White,Marketing,0.985,0.967,10.2,0,15,4.56,85.22,Excelling
+INT-0236,Scarlett Wright,Software Engineering,0.986,0.969,21.9,0,19,4.46,83.16,Excelling
+INT-0237,Mateo Moore,Software Engineering,0.949,0.831,26.9,3,11,4.11,73.78,Average
+INT-0238,Aria Young,Software Engineering,0.865,0.819,24.2,3,8,3.36,69.95,Average
+INT-0239,Daniel Thompson,Marketing,0.91,0.627,17.3,4,8,4.07,71.9,Average
+INT-0240,Levi Torres,Software Engineering,0.835,0.685,26.0,4,5,3.55,67.95,Average
+INT-0241,Benjamin Gonzalez,Data Science,0.786,0.397,33.5,7,2,2.92,49.98,Struggling
+INT-0242,Emily Harris,Marketing,0.756,0.347,20.9,11,6,2.58,42.59,Struggling
+INT-0243,Scarlett Robinson,Data Science,0.734,0.406,29.1,7,2,2.2,45.76,Struggling
+INT-0244,Harper Martin,Software Engineering,0.854,0.7,34.0,3,8,3.27,62.4,Average
+INT-0245,Elizabeth Perez,Software Engineering,0.821,0.736,31.4,2,10,3.29,67.69,Average
+INT-0246,Charlotte Jackson,Design,0.853,0.865,17.8,4,8,4.16,74.6,Average
+INT-0247,Mateo Lopez,Marketing,0.994,0.896,13.1,0,12,4.79,85.7,Excelling
+INT-0248,Evelyn Lopez,Data Science,0.915,0.686,25.6,2,10,4.16,75.81,Average
+INT-0249,Isabella Miller,Software Engineering,0.94,0.869,24.1,3,9,3.44,73.57,Average
+INT-0250,Logan Wilson,Design,0.844,0.837,15.8,2,6,3.8,74.15,Average
+INT-0251,Ella Jackson,Marketing,0.983,0.917,11.3,1,9,4.63,89.48,Excelling
+INT-0252,Alexander Jones,Software Engineering,0.999,0.992,22.5,0,18,4.95,93.79,Excelling
+INT-0253,Scarlett Lopez,Design,0.987,0.964,13.2,0,18,4.55,87.77,Excelling
+INT-0254,Elizabeth Lee,Software Engineering,0.973,0.889,23.4,1,8,4.54,84.46,Excelling
+INT-0255,Mateo Thompson,Data Science,0.613,0.522,26.2,9,1,2.46,47.27,Struggling
+INT-0256,Alexander Hill,Marketing,0.965,0.997,10.2,1,21,4.71,84.86,Excelling
+INT-0257,Aria Wilson,Software Engineering,0.851,0.635,22.3,2,11,3.48,62.65,Average
+INT-0258,Ella Jones,Design,0.844,0.664,14.4,3,11,3.71,70.43,Average
+INT-0259,Scarlett Thompson,Product Management,0.966,0.998,8.6,0,9,4.47,87.9,Excelling
+INT-0260,Avery Hernandez,Marketing,0.913,0.775,15.1,1,7,3.66,75.02,Average
+INT-0261,Mason Lopez,Software Engineering,0.934,0.853,24.0,4,3,4.14,78.3,Average
+INT-0262,Isabella Martinez,Software Engineering,0.839,0.692,22.3,4,7,3.25,67.15,Average
+INT-0263,Harper Nguyen,Software Engineering,0.913,0.814,27.4,1,7,3.54,70.12,Average
+INT-0264,Sophia Gonzalez,Product Management,0.856,0.62,18.5,1,10,3.61,67.67,Average
+INT-0265,Owen Rodriguez,Software Engineering,0.887,0.844,27.9,3,6,3.32,70.83,Average
+INT-0266,Sofia Johnson,Data Science,0.892,0.693,27.4,1,8,4.1,70.64,Average
+INT-0267,Ava Lewis,Product Management,0.923,0.848,18.2,3,3,4.0,76.1,Average
+INT-0268,Victoria Nguyen,Software Engineering,0.988,0.917,21.0,0,15,4.47,85.86,Excelling
+INT-0269,Evelyn Davis,Marketing,0.924,0.805,15.9,3,6,3.46,73.99,Average
+INT-0270,Emma Perez,Software Engineering,0.948,0.648,25.7,2,12,3.46,66.89,Average
+INT-0271,Harper Miller,Design,0.971,0.955,16.1,1,17,4.36,86.09,Excelling
+INT-0272,Elizabeth Brown,Data Science,0.99,0.962,17.8,0,19,4.87,89.24,Excelling
+INT-0273,Mateo Garcia,Software Engineering,0.928,0.795,23.6,2,12,3.23,69.41,Average
+INT-0274,Ella Jackson,Software Engineering,0.825,0.83,30.1,3,10,3.55,69.28,Average
+INT-0275,Aria Clark,Data Science,0.971,0.974,18.6,0,15,4.92,89.58,Excelling
+INT-0276,James Sanchez,Product Management,0.971,0.944,8.7,0,16,4.9,91.93,Excelling
+INT-0277,Evelyn Hill,Product Management,0.954,0.652,12.5,4,10,3.22,67.55,Average
+INT-0278,Olivia Gonzalez,Marketing,0.83,0.878,12.0,1,10,4.25,78.31,Average
+INT-0279,Logan Martin,Software Engineering,0.895,0.668,23.0,1,9,3.67,67.17,Average
+INT-0280,Logan Davis,Software Engineering,0.851,0.714,24.6,3,6,3.68,67.41,Average
+INT-0281,Aria Smith,Software Engineering,0.933,0.812,27.1,1,4,3.79,74.74,Average
+INT-0282,Olivia Gonzalez,Marketing,0.63,0.395,24.3,5,7,1.84,37.22,Struggling
+INT-0283,Logan Harris,Design,0.93,0.652,16.7,3,11,3.9,68.69,Average
+INT-0284,Madison Nguyen,Data Science,0.83,0.856,26.5,4,7,3.41,68.11,Average
+INT-0285,Oliver Young,Software Engineering,0.896,0.64,20.0,3,7,4.25,72.32,Average
+INT-0286,Abigail Thomas,Marketing,0.994,0.9,10.6,1,20,4.9,88.77,Excelling
+INT-0287,Abigail Hernandez,Product Management,0.836,0.837,13.6,1,11,3.75,74.88,Average
+INT-0288,Victoria Scott,Product Management,0.767,0.614,20.1,8,7,2.41,51.33,Average
+INT-0289,Scarlett Jackson,Design,0.995,0.994,14.7,1,11,4.83,90.2,Excelling
+INT-0290,Michael Moore,Software Engineering,0.71,0.524,35.1,5,5,1.59,41.98,Struggling
+INT-0291,Lucas Anderson,Software Engineering,0.936,0.79,29.7,1,8,3.65,76.08,Average
+INT-0292,Ella Smith,Design,0.837,0.724,20.6,2,3,4.07,74.7,Average
+INT-0293,Olivia Thomas,Marketing,0.826,0.691,19.7,4,13,4.25,70.45,Average
+INT-0294,Emily Hernandez,Software Engineering,0.974,0.885,21.0,1,9,4.43,83.66,Excelling
+INT-0295,Benjamin Martinez,Product Management,0.84,0.819,18.2,3,8,3.32,72.57,Average
+INT-0296,Levi Thomas,Product Management,0.873,0.822,10.5,3,5,3.58,72.74,Average
+INT-0297,Elijah Nguyen,Marketing,0.602,0.347,23.6,11,7,3.08,41.62,Struggling
+INT-0298,Benjamin White,Marketing,0.944,0.783,12.6,3,11,4.09,73.52,Average
+INT-0299,Logan Davis,Data Science,0.973,0.918,19.2,0,14,4.74,89.89,Excelling
+INT-0300,Logan Scott,Data Science,0.841,0.775,23.7,2,3,4.1,73.96,Average
+INT-0301,Jacob Davis,Data Science,0.88,0.872,19.3,3,10,3.92,77.77,Average
+INT-0302,Logan Ramirez,Product Management,0.902,0.757,16.0,4,3,4.04,73.16,Average
+INT-0303,Victoria Scott,Product Management,0.847,0.743,12.9,3,6,3.72,69.09,Average
+INT-0304,Sofia Taylor,Product Management,0.69,0.432,20.7,8,6,1.6,38.01,Struggling
+INT-0305,Isabella Allen,Software Engineering,0.83,0.77,26.0,1,7,4.14,71.76,Average
+INT-0306,Michael Gonzalez,Product Management,0.87,0.643,9.6,4,10,3.42,68.05,Average
+INT-0307,Logan Lewis,Product Management,0.849,0.761,16.8,1,4,3.45,73.8,Average
+INT-0308,Charlotte Wright,Marketing,0.876,0.684,13.8,4,3,4.09,72.08,Average
+INT-0309,Oliver Moore,Product Management,0.58,0.483,23.9,6,3,2.36,43.1,Struggling
+INT-0310,Ava Harris,Product Management,0.854,0.735,13.7,2,3,3.51,71.34,Average
+INT-0311,Liam Martinez,Data Science,0.968,0.9,21.3,1,21,4.94,89.82,Excelling
+INT-0312,Jackson Jones,Data Science,0.65,0.543,38.1,6,3,1.88,45.98,Struggling
+INT-0313,Madison Smith,Software Engineering,0.923,0.775,30.1,1,13,4.17,75.62,Average
+INT-0314,Mason Young,Data Science,0.885,0.679,21.7,4,12,4.02,69.95,Average
+INT-0315,Mia Lee,Marketing,0.879,0.709,10.7,2,7,4.26,75.39,Average
+INT-0316,Jacob Harris,Product Management,0.847,0.858,14.0,4,3,3.81,78.12,Average
+INT-0317,Ethan Clark,Software Engineering,0.88,0.701,26.9,1,9,4.0,73.2,Average
+INT-0318,Charlotte Allen,Software Engineering,0.937,0.876,28.4,2,9,4.07,77.71,Average
+INT-0319,Sebastian Wright,Marketing,0.867,0.762,14.9,2,3,3.25,68.68,Average
+INT-0320,Emma Lee,Software Engineering,0.962,0.928,19.9,1,12,4.77,86.22,Excelling
+INT-0321,Oliver Ramirez,Software Engineering,0.99,0.923,20.9,1,11,4.74,84.95,Excelling
+INT-0322,Harper Jones,Software Engineering,0.925,0.762,24.1,3,3,3.42,72.58,Average
+INT-0323,Ella Jones,Software Engineering,0.925,0.745,27.6,4,6,3.44,66.91,Average
+INT-0324,Jack Williams,Software Engineering,0.92,0.869,27.7,2,3,3.67,76.26,Average
+INT-0325,Emily Torres,Data Science,0.946,0.757,24.1,4,4,3.98,72.14,Average
+INT-0326,Victoria Martinez,Data Science,0.987,0.941,18.6,1,6,4.6,86.04,Excelling
+INT-0327,James Jackson,Design,0.823,0.713,11.8,1,4,3.57,70.02,Average
+INT-0328,Harper Lee,Data Science,0.841,0.809,16.8,4,10,3.86,74.93,Average
+INT-0329,Lucas Rodriguez,Product Management,0.928,0.874,13.6,2,8,3.83,78.05,Average
+INT-0330,Emma Gonzalez,Software Engineering,0.89,0.666,26.3,4,13,3.32,62.25,Average
+INT-0331,Noah Smith,Software Engineering,0.906,0.705,29.8,4,5,3.41,66.33,Average
+INT-0332,Owen Young,Product Management,0.868,0.846,14.2,4,9,3.3,70.44,Average
+INT-0333,Sebastian Ramirez,Software Engineering,0.939,0.667,23.1,2,7,3.67,72.19,Average
+INT-0334,Ella Davis,Data Science,0.919,0.759,24.0,1,8,3.9,73.46,Average
+INT-0335,Aria Sanchez,Marketing,0.607,0.313,23.9,7,6,1.84,35.15,Struggling
+INT-0336,Sebastian Williams,Marketing,0.94,0.793,12.8,2,9,3.68,78.92,Average
+INT-0337,Benjamin Smith,Software Engineering,0.921,0.862,21.2,2,4,3.78,78.16,Average
+INT-0338,Ava Robinson,Software Engineering,0.827,0.809,26.3,2,5,3.33,67.8,Average
+INT-0339,Jackson Taylor,Marketing,0.888,0.635,14.7,2,12,3.39,64.8,Average
+INT-0340,Emily Anderson,Software Engineering,0.92,0.854,23.0,3,4,3.84,77.05,Average
+INT-0341,Victoria Lee,Marketing,0.837,0.807,16.2,1,5,3.4,72.06,Average
+INT-0342,Lucas Johnson,Product Management,0.979,0.883,11.3,1,12,4.47,86.69,Excelling
+INT-0343,Mia Hill,Design,0.859,0.655,18.1,1,6,4.0,69.6,Average
+INT-0344,Jack King,Software Engineering,0.856,0.821,26.0,1,8,3.62,74.38,Average
+INT-0345,Jack King,Product Management,0.925,0.829,16.8,2,9,3.35,68.69,Average
+INT-0346,Mason Robinson,Data Science,0.945,0.721,23.1,2,8,3.52,69.73,Average
+INT-0347,Amelia Clark,Data Science,0.937,0.844,19.9,2,9,3.55,73.62,Average
+INT-0348,Sebastian Nguyen,Software Engineering,0.826,0.633,25.4,2,10,3.89,66.54,Average
+INT-0349,Madison White,Product Management,0.973,0.961,11.1,1,11,4.54,87.86,Excelling
+INT-0350,Amelia Robinson,Software Engineering,0.888,0.732,19.9,1,6,3.28,71.06,Average
+INT-0351,Harper Jones,Data Science,0.937,0.682,19.2,2,11,3.41,65.99,Average
+INT-0352,Avery Brown,Software Engineering,0.928,0.636,28.0,3,9,3.83,63.48,Average
+INT-0353,James Taylor,Product Management,0.56,0.317,28.8,9,7,2.87,39.47,Struggling
+INT-0354,James Taylor,Product Management,0.962,0.933,12.0,1,19,4.89,91.29,Excelling
+INT-0355,Michael White,Product Management,0.879,0.63,16.7,2,8,3.69,64.62,Average
+INT-0356,Ava King,Software Engineering,0.912,0.711,26.4,2,7,3.88,70.13,Average
+INT-0357,Oliver Johnson,Software Engineering,0.964,0.972,19.9,1,8,4.98,91.9,Excelling
+INT-0358,Charlotte Hernandez,Marketing,0.892,0.694,13.4,2,5,3.77,71.22,Average
+INT-0359,Emily Thomas,Data Science,0.735,0.393,24.0,7,6,1.6,41.77,Struggling
+INT-0360,Ella Hernandez,Software Engineering,0.596,0.331,41.2,5,2,2.04,32.91,Struggling
+INT-0361,Alexander Davis,Marketing,0.948,0.779,11.5,1,5,3.8,75.44,Average
+INT-0362,Noah Flores,Design,0.868,0.842,16.4,2,4,3.82,78.78,Average
+INT-0363,Noah Harris,Product Management,0.822,0.871,17.2,2,4,3.61,72.6,Average
+INT-0364,Olivia Young,Product Management,0.821,0.722,9.2,4,9,4.14,75.54,Average
+INT-0365,Olivia Clark,Design,0.707,0.545,23.2,9,5,2.01,45.99,Struggling
+INT-0366,Avery Young,Software Engineering,0.911,0.854,26.8,1,4,3.89,77.61,Average
+INT-0367,Evelyn Lee,Marketing,0.938,0.744,15.6,4,5,3.94,76.27,Average
+INT-0368,Ava Moore,Design,0.862,0.668,17.8,1,6,4.03,72.54,Average
+INT-0369,Logan Perez,Software Engineering,0.852,0.78,25.9,1,7,3.24,67.66,Average
+INT-0370,Abigail Garcia,Product Management,0.886,0.658,17.8,4,9,4.28,73.16,Average
+INT-0371,Emma Jones,Marketing,0.953,0.709,15.9,4,7,4.28,73.76,Average
+INT-0372,Benjamin Sanchez,Marketing,0.865,0.622,15.5,4,3,3.62,66.7,Average
+INT-0373,Sebastian Wilson,Marketing,0.832,0.76,16.3,2,10,4.2,72.87,Average
+INT-0374,Jacob Clark,Design,0.965,0.997,13.4,0,14,4.43,88.65,Excelling
+INT-0375,Isabella Sanchez,Product Management,0.682,0.56,32.7,10,4,1.4,42.98,Struggling
+INT-0376,Ethan Robinson,Software Engineering,0.908,0.676,19.1,1,5,3.89,70.9,Average
+INT-0377,Harper Sanchez,Design,0.849,0.827,22.4,1,5,4.01,78.48,Average
+INT-0378,Mateo Smith,Software Engineering,0.854,0.673,28.7,3,4,4.25,77.08,Average
+INT-0379,Elijah Wright,Data Science,0.827,0.708,22.7,2,6,3.65,68.72,Average
+INT-0380,Amelia Perez,Data Science,0.985,0.957,18.2,0,7,4.9,91.37,Excelling
+INT-0381,Lucas Sanchez,Data Science,0.696,0.509,31.4,10,4,1.75,42.61,Struggling
+INT-0382,Logan Thompson,Data Science,0.888,0.655,25.3,4,12,3.47,65.75,Average
+INT-0383,Lucas White,Design,0.949,0.68,17.9,1,9,3.52,71.4,Average
+INT-0384,Liam Sanchez,Product Management,0.913,0.651,11.8,4,5,4.25,72.29,Average
+INT-0385,Lucas Miller,Marketing,0.901,0.795,16.7,2,8,3.22,69.39,Average
+INT-0386,Olivia Thompson,Software Engineering,0.931,0.64,30.8,4,9,3.51,61.91,Average
+INT-0387,Mason Nguyen,Design,0.856,0.863,12.2,2,10,3.34,73.18,Average
+INT-0388,Scarlett Anderson,Design,0.864,0.754,25.1,1,12,4.14,76.32,Average
+INT-0389,Elizabeth Torres,Product Management,0.901,0.827,10.9,4,6,4.15,76.31,Average
+INT-0390,Logan Martinez,Software Engineering,0.754,0.521,32.2,6,7,2.93,53.46,Average
+INT-0391,Aria Taylor,Software Engineering,0.977,0.893,19.5,1,16,4.32,82.84,Excelling
+INT-0392,Aria Perez,Software Engineering,0.849,0.835,26.0,3,9,3.81,72.52,Average
+INT-0393,Jacob Harris,Software Engineering,0.999,0.942,19.4,1,9,4.5,82.7,Excelling
+INT-0394,Harper Gonzalez,Data Science,0.94,0.699,18.5,2,6,3.41,71.76,Average
+INT-0395,Michael Harris,Design,0.972,0.974,12.6,0,16,4.63,90.43,Excelling
+INT-0396,Noah Martinez,Data Science,0.963,0.925,18.3,0,14,4.87,93.8,Excelling
+INT-0397,Olivia Moore,Software Engineering,0.884,0.706,26.7,2,12,3.26,68.46,Average
+INT-0398,Mateo Perez,Software Engineering,0.856,0.711,29.7,1,10,3.98,73.84,Average
+INT-0399,Sebastian Davis,Software Engineering,0.837,0.87,29.7,2,7,3.9,71.91,Average
+INT-0400,Owen Jackson,Software Engineering,0.963,0.886,24.0,1,12,4.31,78.42,Average
+INT-0401,Victoria Garcia,Software Engineering,0.88,0.627,25.2,1,10,4.06,69.82,Average
+INT-0402,Jacob King,Software Engineering,0.791,0.439,28.6,6,4,2.27,44.21,Struggling
+INT-0403,Oliver Torres,Product Management,0.874,0.851,8.4,2,13,4.18,78.74,Average
+INT-0404,Madison Perez,Design,0.985,0.991,16.0,0,10,4.97,97.17,Excelling
+INT-0405,Abigail Garcia,Data Science,0.971,0.995,19.7,1,19,4.4,89.48,Excelling
+INT-0406,Oliver Brown,Data Science,0.971,0.913,16.8,0,17,4.58,84.47,Excelling
+INT-0407,Jackson Hernandez,Product Management,0.828,0.77,9.7,3,11,3.29,64.97,Average
+INT-0408,Jackson Walker,Software Engineering,0.882,0.753,22.9,4,4,3.48,66.99,Average
+INT-0409,Daniel Rodriguez,Software Engineering,0.862,0.871,26.5,3,7,4.24,77.05,Average
+INT-0410,Olivia Walker,Design,0.9,0.856,18.5,2,5,3.21,71.89,Average
+INT-0411,Owen Torres,Software Engineering,0.806,0.329,40.2,6,3,1.52,33.53,Struggling
+INT-0412,Mateo White,Marketing,0.895,0.624,12.6,3,6,3.48,68.8,Average
+INT-0413,Ella Garcia,Marketing,0.925,0.675,13.3,2,13,4.15,72.42,Average
+INT-0414,Liam Martin,Software Engineering,0.853,0.849,29.4,4,8,3.31,71.19,Average
+INT-0415,Logan Hernandez,Software Engineering,0.965,0.887,17.7,0,13,4.89,87.5,Excelling
+INT-0416,Noah Anderson,Product Management,0.858,0.647,15.0,2,11,3.52,69.1,Average
+INT-0417,Oliver Robinson,Software Engineering,0.987,0.896,21.3,0,7,4.9,87.15,Excelling
+INT-0418,Jack Johnson,Software Engineering,0.822,0.853,28.1,1,10,3.23,68.73,Average
+INT-0419,Amelia Hernandez,Product Management,0.867,0.754,15.5,1,6,4.08,74.22,Average
+INT-0420,Elijah Sanchez,Data Science,0.853,0.678,19.9,3,13,3.75,67.55,Average
+INT-0421,Ava Garcia,Software Engineering,0.552,0.507,34.0,6,6,2.22,48.36,Struggling
+INT-0422,Jacob Brown,Design,0.831,0.804,11.1,1,4,3.92,76.25,Average
+INT-0423,Evelyn Martin,Data Science,0.942,0.772,24.2,3,6,3.99,74.46,Average
+INT-0424,Madison Martin,Product Management,0.575,0.447,25.0,7,1,1.99,43.36,Struggling
+INT-0425,Benjamin Smith,Product Management,0.854,0.871,18.2,1,6,4.25,80.15,Excelling
+INT-0426,Jacob Wilson,Marketing,0.937,0.704,12.8,2,13,4.18,77.56,Average
+INT-0427,Jack Torres,Data Science,0.967,0.912,19.8,0,10,4.38,83.7,Excelling
+INT-0428,Mia Scott,Design,0.835,0.834,14.8,3,11,3.35,70.84,Average
+INT-0429,Charlotte Williams,Software Engineering,0.827,0.867,17.9,2,8,3.98,75.33,Average
+INT-0430,Madison Garcia,Product Management,0.756,0.465,23.6,11,6,2.76,52.36,Average
+INT-0431,James Jones,Software Engineering,0.91,0.824,24.3,1,5,3.65,74.19,Average
+INT-0432,Emily Martinez,Software Engineering,0.905,0.643,22.8,2,4,3.94,67.34,Average
+INT-0433,Liam Gonzalez,Software Engineering,0.903,0.812,28.7,4,8,3.43,70.68,Average
+INT-0434,Owen Johnson,Design,0.994,0.935,16.4,1,14,4.45,84.83,Excelling
+INT-0435,Michael Smith,Design,0.837,0.638,18.3,1,9,3.73,67.31,Average
+INT-0436,Victoria Rodriguez,Software Engineering,0.97,0.985,21.6,1,21,4.36,86.82,Excelling
+INT-0437,Harper Rodriguez,Software Engineering,0.971,0.971,22.1,0,17,4.81,92.32,Excelling
+INT-0438,Mia Anderson,Product Management,0.649,0.425,21.4,7,3,3.15,50.74,Average
+INT-0439,Daniel Nguyen,Data Science,0.932,0.683,23.7,2,5,3.27,65.26,Average
+INT-0440,Scarlett Robinson,Software Engineering,0.971,0.941,18.9,1,18,4.84,87.38,Excelling
+INT-0441,Ella Jones,Marketing,0.778,0.415,19.7,5,3,2.57,50.54,Average
+INT-0442,Lucas Hernandez,Data Science,0.909,0.878,19.6,2,6,4.06,75.32,Average
+INT-0443,Isabella King,Design,0.967,0.984,15.1,0,7,4.61,87.12,Excelling
+INT-0444,Benjamin Wright,Software Engineering,0.861,0.736,25.1,4,9,4.0,71.89,Average
+INT-0445,Scarlett Smith,Data Science,0.958,0.679,26.1,4,10,3.93,66.88,Average
+INT-0446,Owen Perez,Data Science,0.884,0.723,24.4,4,5,3.67,68.51,Average
+INT-0447,Avery Davis,Product Management,0.886,0.707,11.6,3,7,3.84,71.01,Average
+INT-0448,Mia Torres,Data Science,0.9,0.784,23.9,4,13,3.77,74.03,Average
+INT-0449,Lucas Robinson,Marketing,0.671,0.395,22.4,11,4,3.06,46.69,Struggling
+INT-0450,Scarlett Lee,Software Engineering,0.865,0.687,27.4,3,9,3.71,70.31,Average
+INT-0451,Victoria Jones,Product Management,0.95,0.846,16.6,3,8,3.98,78.26,Average
+INT-0452,Evelyn Wilson,Data Science,0.862,0.854,25.3,3,3,3.89,78.83,Average
+INT-0453,Jacob Brown,Software Engineering,0.937,0.77,26.6,2,4,3.91,71.12,Average
+INT-0454,Elizabeth Harris,Marketing,0.894,0.629,18.8,1,7,3.9,72.99,Average
+INT-0455,Mason Flores,Software Engineering,0.881,0.696,27.3,2,13,3.8,68.78,Average
+INT-0456,Elijah Hill,Software Engineering,0.917,0.827,26.4,2,8,3.38,74.85,Average
+INT-0457,Owen Wilson,Design,0.84,0.848,17.1,1,13,3.78,78.36,Average
+INT-0458,Levi Nguyen,Data Science,0.947,0.733,20.1,4,10,3.34,62.99,Average
+INT-0459,Madison Thompson,Product Management,0.986,0.918,10.8,1,11,4.74,89.15,Excelling
+INT-0460,Amelia Allen,Software Engineering,0.587,0.383,36.4,11,4,1.97,38.01,Struggling
+INT-0461,Elizabeth Taylor,Product Management,0.905,0.837,14.8,3,5,3.98,80.01,Excelling
+INT-0462,Madison Johnson,Software Engineering,0.923,0.692,27.4,3,9,3.9,67.96,Average
+INT-0463,Lucas Flores,Data Science,0.96,0.689,22.8,4,13,3.51,69.36,Average
+INT-0464,Owen Hill,Design,0.557,0.523,36.1,9,7,2.65,46.59,Struggling
+INT-0465,Oliver Garcia,Product Management,0.956,0.874,12.4,3,4,3.27,75.63,Average
+INT-0466,Olivia Miller,Data Science,0.943,0.754,23.3,4,9,3.79,74.09,Average
+INT-0467,Elijah Anderson,Software Engineering,0.928,0.815,25.3,3,5,3.85,76.94,Average
+INT-0468,Avery Allen,Design,0.834,0.637,10.6,2,7,3.85,68.1,Average
+INT-0469,Jackson Hill,Data Science,0.94,0.741,21.4,3,12,4.06,74.73,Average
+INT-0470,Sofia Scott,Product Management,0.859,0.723,11.2,3,8,4.22,74.92,Average
+INT-0471,Avery Nguyen,Product Management,0.948,0.875,13.8,2,7,3.93,79.1,Average
+INT-0472,Madison Torres,Software Engineering,0.913,0.806,25.9,4,7,3.49,70.73,Average
+INT-0473,Sofia Allen,Software Engineering,0.838,0.79,27.2,1,5,3.24,69.2,Average
+INT-0474,Noah Perez,Marketing,0.942,0.852,12.4,3,13,3.69,75.52,Average
+INT-0475,Liam Martinez,Software Engineering,0.571,0.515,34.4,6,6,2.84,50.85,Average
+INT-0476,Ava Martinez,Software Engineering,0.879,0.838,28.1,4,3,4.16,78.56,Average
+INT-0477,Madison Nguyen,Design,0.699,0.362,24.8,7,6,1.4,34.74,Struggling
+INT-0478,Charlotte Walker,Marketing,0.935,0.818,8.5,2,4,3.25,75.97,Average
+INT-0479,Mateo White,Product Management,0.868,0.762,14.5,2,12,3.3,68.29,Average
+INT-0480,Amelia Lewis,Marketing,0.902,0.669,17.2,2,7,3.41,69.38,Average
+INT-0481,Elijah Jones,Marketing,0.962,0.951,11.4,1,10,4.89,92.59,Excelling
+INT-0482,Avery Brown,Software Engineering,0.563,0.483,36.7,5,1,2.84,47.81,Struggling
+INT-0483,Benjamin Johnson,Software Engineering,0.869,0.775,29.8,2,5,3.5,68.13,Average
+INT-0484,Sofia Walker,Software Engineering,0.856,0.838,29.2,1,7,3.99,74.56,Average
+INT-0485,Mateo Scott,Data Science,0.945,0.799,21.0,2,4,3.51,73.7,Average
+INT-0486,Jacob Clark,Product Management,0.733,0.575,25.0,6,2,3.13,60.83,Average
+INT-0487,Ava Martin,Data Science,0.846,0.647,22.9,1,12,4.09,67.06,Average
+INT-0488,Mia Martinez,Data Science,0.907,0.823,21.7,3,4,3.97,76.11,Average
+INT-0489,Owen Nguyen,Data Science,0.962,0.97,20.3,1,5,4.9,89.33,Excelling
+INT-0490,Oliver Davis,Software Engineering,0.823,0.732,25.5,1,11,3.24,65.87,Average
+INT-0491,Emily Sanchez,Data Science,0.967,0.965,17.0,1,16,4.42,86.33,Excelling
+INT-0492,Benjamin Sanchez,Software Engineering,0.827,0.746,18.2,2,5,3.22,66.61,Average
+INT-0493,Charlotte Flores,Software Engineering,0.957,0.678,23.6,3,3,3.43,70.03,Average
+INT-0494,Mason Harris,Software Engineering,0.855,0.853,22.1,2,13,3.83,78.29,Average
+INT-0495,Madison Flores,Data Science,0.937,0.748,21.9,1,5,4.2,76.42,Average
+INT-0496,Benjamin Scott,Product Management,0.843,0.621,10.2,1,12,4.28,72.23,Average
+INT-0497,Noah Jones,Software Engineering,0.828,0.837,27.8,4,9,3.7,71.06,Average
+INT-0498,Victoria Davis,Software Engineering,0.943,0.671,29.3,2,11,4.24,72.65,Average
+INT-0499,Logan Walker,Marketing,0.906,0.678,13.9,1,6,3.8,75.3,Average
+INT-0500,Isabella Lewis,Software Engineering,0.847,0.755,23.0,3,8,3.72,70.5,Average
+INT-0501,Lucas Flores,Design,0.973,0.949,14.6,0,5,4.66,86.8,Excelling
+INT-0502,Ethan Hernandez,Data Science,0.579,0.436,39.6,9,4,2.1,38.37,Struggling
+INT-0503,Emily Smith,Data Science,0.994,0.945,21.2,1,20,4.36,86.72,Excelling
+INT-0504,Victoria Lee,Marketing,0.986,0.944,7.2,1,16,4.77,88.36,Excelling
+INT-0505,Jacob Scott,Software Engineering,0.985,0.912,19.1,0,21,4.33,84.39,Excelling
+INT-0506,Emily Smith,Marketing,0.945,0.768,8.9,2,3,4.12,78.72,Average
+INT-0507,Owen Anderson,Data Science,0.843,0.8,18.6,3,3,3.94,73.06,Average
+INT-0508,Abigail Rodriguez,Design,0.999,0.962,14.5,1,6,4.47,84.02,Excelling
+INT-0509,Isabella Martinez,Software Engineering,0.835,0.823,24.3,4,6,4.2,73.48,Average
+INT-0510,Jacob Wright,Data Science,0.908,0.732,19.5,3,7,3.68,69.28,Average
+INT-0511,Elizabeth Sanchez,Marketing,0.927,0.863,17.1,1,7,4.23,80.52,Excelling
+INT-0512,Mia Nguyen,Software Engineering,0.942,0.812,27.6,4,4,3.48,71.45,Average
+INT-0513,Liam Miller,Data Science,0.858,0.857,16.9,2,11,3.9,78.63,Average
+INT-0514,Mason Clark,Product Management,0.856,0.807,16.9,1,6,3.23,68.52,Average
+INT-0515,Sebastian Clark,Product Management,0.985,0.898,11.0,1,15,4.88,89.79,Excelling
+INT-0516,Harper White,Software Engineering,0.726,0.43,38.1,10,5,2.39,42.18,Struggling
+INT-0517,Elizabeth Miller,Product Management,0.983,0.99,8.9,1,10,4.42,85.11,Excelling
+INT-0518,Oliver White,Design,0.571,0.432,27.3,8,5,2.56,44.26,Struggling
+INT-0519,Madison Lewis,Design,0.832,0.82,12.1,1,11,3.89,78.96,Average
+INT-0520,Ethan Sanchez,Software Engineering,0.567,0.535,39.5,6,4,2.24,46.61,Struggling
+INT-0521,Logan Lee,Product Management,0.761,0.365,20.0,5,2,1.72,41.08,Struggling
+INT-0522,Sophia Taylor,Software Engineering,0.976,0.93,20.3,0,17,4.66,89.35,Excelling
+INT-0523,Michael Martin,Design,0.947,0.656,15.3,2,8,3.26,67.4,Average
+INT-0524,Ethan Ramirez,Data Science,0.828,0.651,27.4,2,4,3.84,69.46,Average
+INT-0525,Owen Miller,Software Engineering,0.863,0.746,24.0,2,10,3.27,64.49,Average
+INT-0526,Emma Young,Product Management,0.844,0.714,16.8,3,8,3.9,68.81,Average
+INT-0527,Charlotte Robinson,Software Engineering,0.902,0.698,25.9,1,10,3.24,68.18,Average
+INT-0528,Emily Jackson,Design,0.88,0.827,15.5,2,3,3.85,79.17,Average
+INT-0529,Levi Robinson,Design,0.92,0.685,15.0,2,7,4.2,75.08,Average
+INT-0530,Avery Lewis,Marketing,0.985,0.883,8.7,0,15,4.75,86.78,Excelling
+INT-0531,Jackson Thomas,Software Engineering,0.923,0.703,25.8,1,11,3.76,69.16,Average
+INT-0532,Owen Jackson,Marketing,0.847,0.807,15.8,3,10,3.93,74.32,Average
+INT-0533,Mason Smith,Software Engineering,0.917,0.866,24.6,3,5,3.9,79.11,Average
+INT-0534,Lucas Johnson,Software Engineering,0.893,0.622,24.5,1,3,3.66,66.37,Average
+INT-0535,Logan Robinson,Product Management,0.882,0.81,11.4,3,9,3.46,74.98,Average
+INT-0536,Jack Brown,Software Engineering,0.902,0.675,22.4,4,7,3.46,67.83,Average
+INT-0537,Emma Davis,Data Science,0.936,0.728,18.2,1,3,3.48,74.41,Average
+INT-0538,Avery Hill,Design,0.982,0.886,16.0,0,20,4.79,87.54,Excelling
+INT-0539,Olivia Young,Software Engineering,0.918,0.752,24.4,1,8,3.69,72.1,Average
+INT-0540,James Martinez,Software Engineering,0.861,0.846,24.7,2,10,4.19,79.82,Average
+INT-0541,Evelyn King,Design,0.903,0.807,16.0,1,9,3.88,74.48,Average
+INT-0542,Madison Thompson,Software Engineering,0.85,0.685,25.0,2,8,4.11,70.34,Average
+INT-0543,Logan Young,Product Management,0.888,0.863,15.1,3,9,3.9,74.05,Average
+INT-0544,Sophia Lewis,Design,0.884,0.659,16.5,1,11,4.22,70.69,Average
+INT-0545,Elijah Smith,Design,0.967,0.916,14.4,1,6,4.34,88.41,Excelling
+INT-0546,Olivia White,Marketing,0.994,0.992,12.8,0,10,4.95,93.96,Excelling
+INT-0547,Emily Davis,Software Engineering,0.975,0.883,20.4,0,20,4.9,84.37,Excelling
+INT-0548,Victoria Williams,Software Engineering,0.72,0.529,34.2,5,4,2.06,49.23,Struggling
+INT-0549,Madison Ramirez,Product Management,0.955,0.871,15.9,4,7,3.52,74.06,Average
+INT-0550,Elijah King,Design,0.956,0.621,22.5,4,11,3.65,68.04,Average
+INT-0551,Scarlett Young,Data Science,0.973,0.91,15.5,0,8,4.99,90.56,Excelling
+INT-0552,Daniel Wilson,Software Engineering,0.959,0.828,20.9,4,8,4.13,80.95,Excelling
+INT-0553,Levi Thomas,Software Engineering,0.962,0.905,22.0,1,14,4.95,86.28,Excelling
+INT-0554,Noah Torres,Software Engineering,0.835,0.803,25.7,4,9,3.53,68.57,Average
+INT-0555,Abigail Wilson,Product Management,0.96,0.843,16.1,1,5,3.65,71.46,Average
+INT-0556,Ella Moore,Data Science,0.911,0.813,23.6,1,5,3.23,70.87,Average
+INT-0557,Sophia Martinez,Design,0.909,0.854,17.9,1,11,3.89,79.35,Average
+INT-0558,Sophia Allen,Product Management,0.836,0.839,17.1,3,6,3.35,73.4,Average
+INT-0559,Emily Lee,Software Engineering,0.831,0.795,24.0,2,6,3.96,76.38,Average
+INT-0560,Evelyn Jackson,Marketing,0.85,0.832,14.6,2,8,3.44,73.65,Average
+INT-0561,Mateo Lewis,Data Science,0.956,0.658,18.4,1,5,4.23,75.07,Average
+INT-0562,Mason Johnson,Marketing,0.899,0.718,13.9,3,7,4.26,75.32,Average
+INT-0563,Emma Jones,Product Management,0.958,0.759,9.6,1,4,3.75,76.85,Average
+INT-0564,Michael Hernandez,Product Management,0.918,0.624,10.7,1,7,3.25,64.6,Average
+INT-0565,Liam Williams,Product Management,0.868,0.868,19.1,4,8,4.19,75.5,Average
+INT-0566,Emily Lopez,Software Engineering,0.73,0.34,28.7,6,6,2.73,43.68,Struggling
+INT-0567,Michael Jones,Software Engineering,0.865,0.833,25.4,1,5,3.79,75.23,Average
+INT-0568,Victoria Nguyen,Product Management,0.906,0.661,16.5,4,7,4.26,69.88,Average
+INT-0569,Jackson Rodriguez,Software Engineering,0.902,0.689,32.7,2,5,3.23,63.7,Average
+INT-0570,Sebastian Wright,Software Engineering,0.718,0.599,36.7,10,1,1.61,42.24,Struggling
+INT-0571,Ethan White,Software Engineering,0.839,0.762,26.7,2,6,3.8,72.93,Average
+INT-0572,Harper Martinez,Marketing,0.977,0.982,10.1,1,20,4.9,92.83,Excelling
+INT-0573,Jackson Thompson,Software Engineering,0.786,0.341,40.2,6,5,2.64,44.19,Struggling
+INT-0574,Levi Taylor,Marketing,0.955,0.855,15.3,1,7,3.97,80.44,Excelling
+INT-0575,Harper Wilson,Design,0.853,0.806,16.3,1,4,4.16,78.43,Average
+INT-0576,Isabella Flores,Software Engineering,0.995,0.951,24.2,1,7,4.39,84.52,Excelling
+INT-0577,Liam Harris,Software Engineering,0.843,0.802,24.6,2,3,4.03,73.63,Average
+INT-0578,Aria Rodriguez,Software Engineering,0.831,0.67,21.2,3,3,3.72,70.8,Average
+INT-0579,Ethan Brown,Design,0.974,0.944,10.8,0,11,4.71,84.2,Excelling
+INT-0580,Jacob Lewis,Software Engineering,0.868,0.829,25.4,1,9,3.57,71.69,Average
+INT-0581,Sebastian Thompson,Data Science,0.982,0.951,18.2,1,21,4.95,89.36,Excelling
+INT-0582,Victoria Hernandez,Software Engineering,0.798,0.591,39.8,6,4,2.41,52.54,Average
+INT-0583,Oliver Moore,Product Management,0.982,0.997,11.3,0,20,4.84,94.27,Excelling
+INT-0584,Abigail Scott,Data Science,0.844,0.74,22.2,4,9,3.54,72.23,Average
+INT-0585,Jack King,Product Management,0.865,0.761,17.0,4,5,3.81,71.96,Average
+INT-0586,Harper Torres,Design,0.883,0.871,18.0,1,11,3.62,76.15,Average
+INT-0587,Elizabeth Nguyen,Software Engineering,0.89,0.692,22.1,1,7,4.0,72.88,Average
+INT-0588,Benjamin Thompson,Product Management,0.556,0.434,18.0,5,7,2.75,46.98,Struggling
+INT-0589,Ethan Lee,Software Engineering,0.983,0.905,24.6,0,17,4.82,84.51,Excelling
+INT-0590,Sofia Walker,Design,0.994,0.904,9.5,1,14,4.91,88.99,Excelling
+INT-0591,Oliver Clark,Marketing,0.857,0.755,13.4,2,10,3.46,72.27,Average
+INT-0592,Owen King,Design,0.998,0.997,20.0,1,18,4.56,88.17,Excelling
+INT-0593,Benjamin Miller,Software Engineering,0.858,0.803,27.4,4,10,3.92,73.72,Average
+INT-0594,James Taylor,Software Engineering,0.857,0.795,25.4,1,5,3.26,65.91,Average
+INT-0595,Jacob Lee,Data Science,0.874,0.838,16.9,3,6,4.15,77.87,Average
+INT-0596,Logan Johnson,Data Science,0.922,0.65,26.9,3,7,3.85,67.74,Average
+INT-0597,Emma Scott,Software Engineering,0.848,0.849,29.6,4,4,3.41,67.94,Average
+INT-0598,Jacob Lewis,Data Science,0.907,0.786,24.1,2,9,3.97,76.07,Average
+INT-0599,Abigail Hernandez,Software Engineering,0.994,0.944,22.0,1,12,4.63,90.65,Excelling
+INT-0600,Owen Hernandez,Data Science,0.787,0.551,34.3,6,6,1.54,46.48,Struggling
+INT-0601,Mateo Hill,Product Management,0.979,0.955,9.7,0,16,4.96,93.64,Excelling
+INT-0602,Owen Wright,Data Science,0.896,0.633,19.1,4,13,3.27,65.5,Average
+INT-0603,Sebastian White,Software Engineering,0.825,0.813,28.9,3,8,4.0,74.87,Average
+INT-0604,Ethan Jones,Data Science,0.889,0.86,21.8,3,7,3.22,68.07,Average
+INT-0605,Madison Scott,Software Engineering,0.97,0.939,23.0,0,7,4.59,86.22,Excelling
+INT-0606,Michael Jackson,Design,0.828,0.657,17.6,3,3,3.26,65.51,Average
+INT-0607,Scarlett Taylor,Software Engineering,0.828,0.837,27.4,2,5,3.76,74.51,Average
+INT-0608,Sebastian Rodriguez,Product Management,0.944,0.769,14.0,3,9,3.56,75.27,Average
+INT-0609,Jacob Johnson,Design,0.687,0.46,27.6,10,4,1.42,35.93,Struggling
+INT-0610,Isabella Rodriguez,Product Management,0.854,0.624,14.1,4,8,3.6,67.32,Average
+INT-0611,Owen Taylor,Marketing,0.856,0.644,22.9,2,4,3.31,62.43,Average
+INT-0612,Emma Harris,Product Management,0.96,0.621,16.4,4,3,3.9,68.96,Average
+INT-0613,Owen Harris,Design,0.949,0.644,25.8,4,9,4.25,71.09,Average
+INT-0614,Aria Wright,Marketing,0.876,0.859,14.0,3,6,3.92,79.1,Average
+INT-0615,Olivia Torres,Marketing,0.953,0.687,13.1,2,10,3.57,72.14,Average
+INT-0616,Jackson Nguyen,Marketing,0.915,0.851,10.8,4,13,3.96,78.16,Average
+INT-0617,Sebastian Lopez,Data Science,0.95,0.647,26.8,4,9,3.49,61.58,Average
+INT-0618,Evelyn Torres,Marketing,0.983,0.882,8.2,0,12,4.85,89.36,Excelling
+INT-0619,Harper Martinez,Data Science,0.847,0.715,27.4,2,7,3.32,65.85,Average
+INT-0620,Benjamin Thomas,Software Engineering,0.837,0.876,23.0,4,11,4.06,79.49,Average
+INT-0621,Daniel Jackson,Software Engineering,0.901,0.857,28.7,3,12,3.81,77.26,Average
+INT-0622,Elijah Walker,Software Engineering,0.956,0.661,21.2,4,5,3.59,66.04,Average
+INT-0623,Abigail Taylor,Software Engineering,0.875,0.793,24.7,2,12,3.44,71.9,Average
+INT-0624,Emily Torres,Software Engineering,0.922,0.75,26.1,1,12,3.66,72.96,Average
+INT-0625,Alexander Garcia,Marketing,0.821,0.644,12.2,3,9,3.81,69.56,Average
+INT-0626,Elijah Harris,Software Engineering,0.971,0.919,21.7,1,19,4.38,84.83,Excelling
+INT-0627,Mason Harris,Product Management,0.959,0.85,13.5,2,5,3.72,78.7,Average
+INT-0628,Benjamin Anderson,Software Engineering,0.847,0.74,28.4,4,8,4.19,75.28,Average
+INT-0629,Jacob Sanchez,Software Engineering,0.941,0.709,19.7,3,4,4.19,73.13,Average
+INT-0630,Levi Martinez,Product Management,0.801,0.321,21.7,6,4,2.3,41.85,Struggling
+INT-0631,Alexander Miller,Marketing,0.911,0.686,17.8,3,8,3.6,70.67,Average
+INT-0632,Harper Thompson,Software Engineering,0.847,0.835,27.7,3,3,3.82,69.81,Average
+INT-0633,Jacob Lee,Design,0.92,0.674,21.8,1,3,3.83,72.13,Average
+INT-0634,Ethan Miller,Design,0.88,0.871,20.3,4,9,3.7,75.97,Average
+INT-0635,Lucas Anderson,Software Engineering,0.875,0.867,22.7,4,4,3.55,68.74,Average
+INT-0636,Sophia Rodriguez,Software Engineering,0.943,0.711,28.0,4,4,3.29,65.19,Average
+INT-0637,Elijah Thompson,Design,0.864,0.824,18.3,3,5,3.69,76.94,Average
+INT-0638,Avery Moore,Marketing,0.929,0.719,20.8,3,10,3.69,67.84,Average
+INT-0639,Ella Robinson,Data Science,0.975,0.952,19.6,0,19,4.89,89.99,Excelling
+INT-0640,Aria Wright,Product Management,0.888,0.809,15.6,1,3,3.55,71.93,Average
+INT-0641,Mason Hill,Software Engineering,0.921,0.77,28.0,2,8,3.91,72.05,Average
+INT-0642,Harper Wilson,Data Science,0.985,0.941,18.9,0,19,4.68,91.78,Excelling
+INT-0643,Ella White,Software Engineering,0.831,0.67,27.3,3,13,4.25,70.87,Average
+INT-0644,Scarlett King,Product Management,0.885,0.634,13.2,3,8,3.24,66.02,Average
+INT-0645,Olivia Torres,Marketing,0.857,0.73,15.6,4,10,3.3,67.33,Average
+INT-0646,Owen Sanchez,Marketing,0.878,0.818,16.8,4,10,4.19,73.99,Average
+INT-0647,Emily Hill,Software Engineering,0.835,0.795,29.2,3,6,3.9,69.99,Average
+INT-0648,Amelia Brown,Software Engineering,0.936,0.846,28.8,4,3,3.66,75.92,Average
+INT-0649,Avery Perez,Data Science,0.858,0.88,26.5,3,13,3.39,72.77,Average
+INT-0650,Elizabeth Gonzalez,Product Management,0.704,0.595,28.5,5,1,3.14,55.69,Average
+INT-0651,Mason Allen,Data Science,0.997,0.917,19.3,0,16,4.45,85.58,Excelling
+INT-0652,Alexander Johnson,Software Engineering,0.854,0.742,22.6,4,13,3.7,71.12,Average
+INT-0653,Scarlett King,Design,0.908,0.751,14.6,2,7,3.27,70.82,Average
+INT-0654,Jackson Gonzalez,Software Engineering,0.974,0.992,21.5,0,17,4.94,89.5,Excelling
+INT-0655,Charlotte Moore,Design,0.921,0.771,18.1,2,13,4.24,73.98,Average
+INT-0656,Levi Young,Software Engineering,0.964,0.901,24.8,0,7,4.78,85.33,Excelling
+INT-0657,Scarlett Hill,Marketing,0.945,0.811,5.7,2,9,3.76,79.4,Average
+INT-0658,Avery Lewis,Software Engineering,0.626,0.481,31.9,5,4,1.38,41.01,Struggling
+INT-0659,Alexander Martinez,Design,0.925,0.8,17.4,4,13,4.29,78.54,Average
+INT-0660,Jackson Harris,Data Science,0.866,0.735,19.0,1,13,4.14,74.35,Average
+INT-0661,Aria Martin,Software Engineering,0.931,0.772,23.6,4,5,4.26,74.76,Average
+INT-0662,Ava Smith,Software Engineering,0.981,0.883,21.0,0,13,4.59,84.65,Excelling
+INT-0663,Jackson Williams,Software Engineering,0.925,0.674,23.2,3,3,3.43,68.55,Average
+INT-0664,Lucas Robinson,Software Engineering,0.838,0.701,23.7,4,11,4.17,73.29,Average
+INT-0665,Noah Moore,Design,0.989,0.976,16.7,1,15,4.49,87.21,Excelling
+INT-0666,Victoria Harris,Data Science,0.839,0.707,23.8,1,7,3.85,75.71,Average
+INT-0667,Emma Anderson,Product Management,0.953,0.819,16.3,2,6,3.5,74.54,Average
+INT-0668,Isabella Anderson,Marketing,0.989,0.993,9.9,1,10,4.92,91.55,Excelling
+INT-0669,Daniel Brown,Marketing,0.899,0.764,17.0,3,8,3.33,72.82,Average
+INT-0670,Benjamin Torres,Software Engineering,0.858,0.625,28.5,3,9,4.0,63.47,Average
+INT-0671,Victoria Garcia,Software Engineering,0.966,1.0,23.2,0,16,4.74,90.54,Excelling
+INT-0672,Aria White,Product Management,0.938,0.879,12.0,2,9,3.67,77.85,Average
+INT-0673,Mia Gonzalez,Design,0.947,0.67,16.7,3,13,3.88,74.08,Average
+INT-0674,Sebastian Harris,Software Engineering,0.826,0.71,29.2,4,3,3.49,67.12,Average
+INT-0675,Sophia Brown,Software Engineering,0.953,0.747,24.4,1,13,3.97,74.79,Average
+INT-0676,Elijah Martin,Data Science,0.963,0.992,15.4,0,14,4.84,92.32,Excelling
+INT-0677,Avery Martinez,Design,0.883,0.827,16.4,3,4,3.8,73.09,Average
+INT-0678,Sebastian Sanchez,Software Engineering,0.926,0.782,30.7,4,7,3.79,73.76,Average
+INT-0679,Olivia Garcia,Data Science,0.922,0.784,20.4,4,5,3.6,69.19,Average
+INT-0680,Ava Jones,Design,0.956,0.649,19.0,4,13,3.5,67.87,Average
+INT-0681,Emily Rodriguez,Software Engineering,0.879,0.806,24.2,2,9,3.86,74.33,Average
+INT-0682,Scarlett Martin,Software Engineering,0.976,0.906,23.5,0,11,4.98,84.55,Excelling
+INT-0683,Scarlett Moore,Marketing,0.851,0.823,15.6,1,9,3.42,73.1,Average
+INT-0684,Harper White,Design,0.886,0.623,13.5,3,6,3.29,65.49,Average
+INT-0685,Olivia Young,Software Engineering,0.758,0.593,37.1,6,5,2.91,53.44,Average
+INT-0686,Scarlett Nguyen,Data Science,0.827,0.824,17.0,3,13,4.13,74.46,Average
+INT-0687,Charlotte Harris,Data Science,0.891,0.681,20.3,2,9,4.13,73.45,Average
+INT-0688,Isabella Brown,Data Science,0.815,0.35,32.0,7,5,1.65,39.22,Struggling
+INT-0689,Lucas Torres,Marketing,0.931,0.669,19.5,1,7,3.27,67.66,Average
+INT-0690,Sebastian Hernandez,Data Science,0.823,0.837,23.0,1,7,3.6,73.32,Average
+INT-0691,Olivia Ramirez,Data Science,0.7,0.589,28.9,9,2,3.05,53.28,Average
+INT-0692,Avery Rodriguez,Data Science,0.831,0.685,21.0,1,13,3.94,75.3,Average
+INT-0693,Olivia Harris,Marketing,0.884,0.778,16.8,1,11,3.41,71.06,Average
+INT-0694,Sebastian Lopez,Data Science,0.955,0.69,19.7,1,3,3.74,69.83,Average
+INT-0695,Isabella Anderson,Design,0.982,0.94,16.2,1,15,4.4,85.91,Excelling
+INT-0696,Owen Harris,Software Engineering,0.867,0.756,24.4,4,5,3.84,70.86,Average
+INT-0697,Ava Hernandez,Product Management,0.99,0.966,8.2,0,18,4.56,88.84,Excelling
+INT-0698,Sebastian White,Product Management,0.926,0.868,12.5,2,11,3.46,79.64,Average
+INT-0699,Amelia Nguyen,Software Engineering,0.876,0.796,21.2,2,6,3.41,68.85,Average
+INT-0700,Elijah Jones,Data Science,0.965,0.959,13.7,1,11,4.54,87.6,Excelling
+INT-0701,Jacob Moore,Data Science,0.821,0.64,21.8,1,10,4.17,68.41,Average
+INT-0702,Oliver Torres,Software Engineering,0.971,0.924,21.9,0,5,4.7,85.8,Excelling
+INT-0703,Charlotte Ramirez,Data Science,0.796,0.58,33.0,10,6,2.2,52.05,Average
+INT-0704,Ava Gonzalez,Software Engineering,0.868,0.807,25.7,1,13,3.52,72.57,Average
+INT-0705,Harper Flores,Software Engineering,0.646,0.357,45.3,7,7,2.59,41.55,Struggling
+INT-0706,Levi Lewis,Product Management,0.888,0.721,14.5,4,13,4.2,72.28,Average
+INT-0707,Olivia Flores,Software Engineering,0.901,0.759,21.9,4,13,3.86,71.46,Average
+INT-0708,Sebastian Flores,Product Management,0.893,0.743,10.6,4,8,3.48,74.13,Average
+INT-0709,Sofia Gonzalez,Data Science,0.946,0.823,22.0,3,12,3.41,73.53,Average
+INT-0710,Madison Garcia,Design,0.905,0.635,16.7,2,8,3.94,69.54,Average
+INT-0711,Daniel Jackson,Marketing,0.729,0.489,19.1,7,6,2.05,47.47,Struggling
+INT-0712,Alexander Flores,Software Engineering,0.877,0.746,25.8,4,6,3.79,71.02,Average
+INT-0713,Logan Allen,Marketing,0.971,0.889,9.9,1,11,4.54,83.99,Excelling
+INT-0714,Charlotte Harris,Software Engineering,0.881,0.833,30.8,1,4,3.8,73.66,Average
+INT-0715,Mateo Clark,Data Science,0.998,0.888,16.2,0,13,4.62,90.74,Excelling
+INT-0716,Jack Miller,Design,0.976,0.961,13.2,0,10,4.46,88.52,Excelling
+INT-0717,Ava Walker,Software Engineering,0.945,0.69,30.8,4,12,3.65,64.76,Average
+INT-0718,Emily Martinez,Data Science,0.847,0.852,23.0,3,4,3.67,74.77,Average
+INT-0719,Levi Robinson,Product Management,0.668,0.431,20.3,8,2,2.06,45.69,Struggling
+INT-0720,Aria Walker,Design,0.691,0.348,25.1,9,3,1.33,32.5,Struggling
+INT-0721,Mason Scott,Marketing,0.701,0.415,19.1,9,4,2.82,47.12,Struggling
+INT-0722,Liam Wilson,Software Engineering,0.931,0.699,26.2,4,8,3.28,68.94,Average
+INT-0723,Charlotte Lewis,Marketing,0.875,0.826,17.1,4,6,3.51,72.53,Average
+INT-0724,Benjamin Hill,Software Engineering,0.854,0.636,30.9,1,10,3.34,63.58,Average
+INT-0725,Liam Young,Product Management,0.893,0.847,9.5,2,3,3.25,70.92,Average
+INT-0726,Charlotte Clark,Design,0.853,0.845,20.6,1,3,3.54,76.08,Average
+INT-0727,Harper Flores,Product Management,0.822,0.717,14.5,3,5,3.59,68.84,Average
+INT-0728,Ella King,Design,0.83,0.825,17.2,3,12,3.44,67.37,Average
+INT-0729,Daniel Wright,Software Engineering,0.767,0.48,34.3,7,1,2.68,46.08,Struggling
+INT-0730,Oliver Jackson,Product Management,0.87,0.83,8.2,2,10,3.52,73.59,Average
+INT-0731,Jackson Miller,Product Management,0.924,0.719,15.9,2,3,3.53,68.54,Average
+INT-0732,James Young,Software Engineering,0.932,0.689,22.0,4,10,3.47,65.75,Average
+INT-0733,Sebastian Ramirez,Design,0.867,0.75,15.8,2,12,3.68,76.66,Average
+INT-0734,Amelia Robinson,Software Engineering,0.94,0.728,27.3,2,9,3.3,69.52,Average
+INT-0735,Victoria Lewis,Marketing,0.886,0.774,8.6,3,5,4.18,71.94,Average
+INT-0736,Ethan Brown,Product Management,0.924,0.629,10.0,2,10,3.83,69.79,Average
+INT-0737,Michael Young,Marketing,0.833,0.87,17.7,4,4,4.09,77.17,Average
+INT-0738,Mateo Brown,Software Engineering,0.822,0.728,26.4,1,6,3.37,64.46,Average
+INT-0739,Sofia Taylor,Marketing,0.919,0.666,12.0,4,4,4.18,73.96,Average
+INT-0740,Benjamin Perez,Data Science,0.84,0.819,22.4,3,11,4.07,71.29,Average
+INT-0741,Harper Martinez,Design,0.994,0.968,15.3,0,19,4.92,93.38,Excelling
+INT-0742,Emma Perez,Data Science,0.959,0.726,25.4,2,11,3.52,73.0,Average
+INT-0743,Jacob Moore,Software Engineering,0.902,0.665,22.7,3,11,4.26,76.9,Average
+INT-0744,Lucas Lewis,Product Management,0.845,0.858,10.9,1,3,3.71,73.61,Average
+INT-0745,Benjamin Scott,Data Science,0.904,0.776,23.8,2,11,3.27,66.76,Average
+INT-0746,Scarlett Lopez,Marketing,0.896,0.766,15.9,1,10,3.77,75.44,Average
+INT-0747,Sophia Lewis,Marketing,0.866,0.649,10.0,2,8,4.16,74.92,Average
+INT-0748,Mia Allen,Design,0.904,0.83,15.0,1,4,3.37,75.35,Average
+INT-0749,Oliver Anderson,Marketing,0.902,0.656,13.4,1,3,3.67,72.09,Average
+INT-0750,Levi Hernandez,Data Science,0.904,0.691,22.1,3,11,3.64,71.63,Average
+INT-0751,Emily Sanchez,Software Engineering,0.998,0.983,22.1,0,14,4.69,89.66,Excelling
+INT-0752,Sebastian King,Software Engineering,0.972,0.928,19.3,1,19,4.52,85.23,Excelling
+INT-0753,Avery Brown,Software Engineering,0.86,0.87,26.1,3,3,3.54,70.51,Average
+INT-0754,Harper Wright,Software Engineering,0.894,0.635,23.8,2,5,3.32,64.17,Average
+INT-0755,Charlotte Hill,Marketing,0.895,0.825,10.5,1,12,4.1,78.84,Average
+INT-0756,Amelia Lewis,Product Management,0.935,0.767,14.0,2,3,3.4,69.97,Average
+INT-0757,Avery Hernandez,Data Science,0.913,0.83,21.7,1,6,3.76,75.63,Average
+INT-0758,Levi Johnson,Product Management,0.895,0.863,16.4,2,9,3.86,75.41,Average
+INT-0759,Lucas Martin,Design,0.932,0.862,15.4,2,8,4.05,81.74,Excelling
+INT-0760,Ethan Hernandez,Product Management,0.969,0.887,10.5,1,16,4.66,87.18,Excelling
+INT-0761,Sofia Williams,Marketing,0.955,0.695,9.3,3,7,4.14,74.07,Average
+INT-0762,Harper Ramirez,Data Science,0.865,0.863,21.2,3,8,3.6,74.53,Average
+INT-0763,Avery Lee,Data Science,0.907,0.661,23.4,1,4,4.26,70.76,Average
+INT-0764,Alexander Torres,Software Engineering,0.843,0.652,27.6,1,5,3.29,62.34,Average
+INT-0765,Michael Garcia,Data Science,0.937,0.701,23.7,2,6,3.76,69.55,Average
+INT-0766,Evelyn Jones,Design,0.852,0.862,20.4,1,5,4.2,78.78,Average
+INT-0767,Olivia Smith,Product Management,0.823,0.705,12.7,2,11,3.89,71.91,Average
+INT-0768,Jack Anderson,Software Engineering,0.996,0.956,23.0,1,14,4.35,85.61,Excelling
+INT-0769,Sebastian Wright,Data Science,0.895,0.699,27.6,2,4,3.63,66.05,Average
+INT-0770,Elizabeth White,Product Management,0.901,0.869,12.6,1,7,3.75,77.87,Average
+INT-0771,Benjamin Moore,Software Engineering,0.867,0.705,30.1,4,4,3.51,64.73,Average
+INT-0772,Amelia Thomas,Data Science,0.967,0.938,19.8,0,13,4.79,81.41,Excelling
+INT-0773,Sofia Davis,Design,0.553,0.324,26.9,10,2,2.27,43.42,Struggling
+INT-0774,Elizabeth Taylor,Data Science,0.821,0.864,21.5,1,5,3.32,70.86,Average
+INT-0775,Avery Davis,Software Engineering,0.98,0.935,22.2,1,19,4.93,87.02,Excelling
+INT-0776,Amelia Clark,Data Science,0.926,0.746,24.5,4,12,3.32,65.41,Average
+INT-0777,Sophia Williams,Design,0.992,0.944,14.8,0,12,4.64,86.31,Excelling
+INT-0778,Avery White,Marketing,0.825,0.787,12.6,3,8,3.49,70.89,Average
+INT-0779,Olivia Martin,Software Engineering,0.852,0.828,19.8,2,7,4.14,79.87,Average
+INT-0780,Amelia Harris,Data Science,0.83,0.635,24.0,1,13,4.22,70.16,Average
+INT-0781,Jackson Wilson,Data Science,0.926,0.795,16.2,2,13,3.78,74.43,Average
+INT-0782,Sophia Taylor,Marketing,0.849,0.767,9.9,1,11,3.88,77.35,Average
+INT-0783,Michael Scott,Product Management,0.874,0.693,12.8,2,8,3.99,71.61,Average
+INT-0784,Isabella Nguyen,Software Engineering,0.912,0.753,22.4,4,5,3.37,68.81,Average
+INT-0785,Ethan Johnson,Design,0.882,0.633,19.0,2,12,3.83,66.89,Average
+INT-0786,Daniel Davis,Software Engineering,0.99,0.917,21.4,1,20,4.72,90.04,Excelling
+INT-0787,Mia Gonzalez,Data Science,0.962,0.948,19.6,1,17,4.83,90.44,Excelling
+INT-0788,Harper Davis,Software Engineering,0.92,0.873,21.2,1,13,4.07,79.25,Average
+INT-0789,Abigail Moore,Data Science,0.978,0.881,16.7,1,18,4.87,86.1,Excelling
+INT-0790,Jackson Moore,Data Science,0.896,0.796,22.0,3,3,3.97,74.69,Average
+INT-0791,Ella Nguyen,Data Science,0.894,0.724,22.1,3,4,4.25,73.88,Average
+INT-0792,Levi Hernandez,Software Engineering,0.862,0.653,28.1,1,9,4.13,67.39,Average
+INT-0793,Elizabeth Allen,Marketing,0.836,0.64,11.3,2,10,3.83,71.48,Average
+INT-0794,Jack Davis,Software Engineering,0.939,0.696,24.6,2,11,3.38,67.44,Average
+INT-0795,Mia Perez,Product Management,0.87,0.654,15.5,2,6,3.94,74.32,Average
+INT-0796,Daniel Taylor,Design,0.921,0.712,11.4,1,9,3.56,72.51,Average
+INT-0797,Benjamin Young,Software Engineering,0.787,0.313,37.5,10,5,2.81,37.72,Struggling
+INT-0798,Amelia Thomas,Data Science,0.953,0.683,24.3,2,8,3.46,65.68,Average
+INT-0799,Ethan Ramirez,Data Science,0.997,0.95,15.3,0,14,4.77,85.26,Excelling
+INT-0800,Michael Allen,Software Engineering,0.868,0.782,25.1,3,13,3.24,65.74,Average
+INT-0801,James Flores,Data Science,0.993,0.972,21.0,0,19,4.55,84.7,Excelling
+INT-0802,Levi Allen,Product Management,0.981,0.88,11.3,1,9,4.47,85.34,Excelling
+INT-0803,Liam Allen,Marketing,0.97,0.977,10.9,1,20,4.5,87.69,Excelling
+INT-0804,Madison Gonzalez,Software Engineering,0.97,0.889,24.0,1,21,4.55,85.33,Excelling
+INT-0805,Jackson Allen,Product Management,0.982,0.978,13.6,0,17,4.97,91.86,Excelling
+INT-0806,Charlotte Sanchez,Data Science,0.905,0.748,22.1,2,6,3.24,68.07,Average
+INT-0807,Ethan Hill,Product Management,0.654,0.349,22.4,6,4,2.53,47.95,Struggling
+INT-0808,Liam Nguyen,Marketing,0.902,0.773,17.0,4,4,3.69,72.73,Average
+INT-0809,Aria Sanchez,Marketing,0.96,0.66,13.4,1,7,4.15,74.14,Average
+INT-0810,Amelia King,Software Engineering,0.875,0.788,23.2,2,11,3.37,68.56,Average
+INT-0811,Owen Hernandez,Software Engineering,0.916,0.824,24.4,1,11,4.07,75.0,Average
+INT-0812,Olivia Garcia,Design,0.978,0.98,14.6,0,13,4.51,90.13,Excelling
+INT-0813,Isabella Garcia,Software Engineering,0.98,0.894,21.1,1,18,4.86,88.15,Excelling
+INT-0814,Isabella Hill,Design,0.996,0.989,13.3,1,19,4.96,95.18,Excelling
+INT-0815,Ella Young,Data Science,0.915,0.822,18.9,3,5,3.34,72.91,Average
+INT-0816,Benjamin Davis,Software Engineering,0.655,0.378,41.7,11,1,3.05,42.93,Struggling
+INT-0817,Elijah Ramirez,Software Engineering,0.554,0.306,34.6,9,2,3.15,43.28,Struggling
+INT-0818,Michael Miller,Software Engineering,0.933,0.635,23.9,1,3,4.21,71.88,Average
+INT-0819,Mia Martin,Design,0.704,0.303,25.6,8,7,1.72,37.79,Struggling
+INT-0820,Alexander Brown,Data Science,0.674,0.395,35.2,9,3,1.27,36.6,Struggling
+INT-0821,Oliver Perez,Data Science,0.985,0.917,19.1,1,13,4.36,84.04,Excelling
+INT-0822,Jacob Williams,Software Engineering,0.949,0.799,24.5,4,12,3.34,73.96,Average
+INT-0823,Lucas Hernandez,Software Engineering,0.903,0.837,26.1,2,9,3.25,73.55,Average
+INT-0824,Mason Lopez,Data Science,0.945,0.622,22.8,4,9,3.42,65.01,Average
+INT-0825,Emily Lopez,Software Engineering,0.906,0.688,23.9,2,11,3.27,67.78,Average
+INT-0826,Charlotte Harris,Product Management,0.616,0.582,17.8,10,5,2.03,47.39,Struggling
+INT-0827,Evelyn Scott,Data Science,0.997,0.929,19.0,1,9,4.43,85.52,Excelling
+INT-0828,Elijah Lewis,Data Science,0.947,0.829,20.1,2,9,3.27,76.32,Average
+INT-0829,Levi Moore,Data Science,0.947,0.652,23.3,4,5,3.79,69.62,Average
+INT-0830,Oliver Moore,Data Science,0.877,0.745,23.0,1,11,3.28,66.97,Average
+INT-0831,Evelyn Perez,Design,0.638,0.602,28.2,6,6,1.77,44.41,Struggling
+INT-0832,Victoria Young,Data Science,0.894,0.819,20.7,3,11,3.21,68.41,Average
+INT-0833,Olivia Ramirez,Software Engineering,0.848,0.876,24.1,2,5,4.01,78.28,Average
+INT-0834,James Wright,Marketing,0.912,0.743,10.6,2,11,3.83,73.47,Average
+INT-0835,Avery Anderson,Software Engineering,0.921,0.816,24.2,1,7,3.44,73.43,Average
+INT-0836,Madison Miller,Software Engineering,0.906,0.82,27.7,3,7,3.31,72.24,Average
+INT-0837,Benjamin Robinson,Design,0.945,0.69,22.2,3,8,4.11,76.79,Average
+INT-0838,Abigail Walker,Product Management,0.973,0.95,12.5,1,13,4.81,88.74,Excelling
+INT-0839,Daniel Martin,Design,0.906,0.782,18.4,2,12,3.35,68.21,Average
+INT-0840,Victoria Brown,Data Science,0.854,0.746,26.2,3,7,4.18,76.87,Average
+INT-0841,Logan Martin,Data Science,0.925,0.645,21.1,4,10,3.72,64.9,Average
+INT-0842,Daniel Young,Software Engineering,0.884,0.723,22.1,4,13,3.56,65.68,Average
+INT-0843,Mateo King,Software Engineering,0.928,0.679,31.8,3,4,4.21,75.05,Average
+INT-0844,Mateo Johnson,Product Management,0.873,0.751,15.6,3,13,3.87,75.12,Average
+INT-0845,Amelia King,Data Science,0.888,0.751,17.4,3,5,3.39,70.58,Average
+INT-0846,Mateo Garcia,Product Management,0.982,0.896,13.1,1,10,4.84,87.66,Excelling
+INT-0847,Aria Lopez,Product Management,0.953,0.716,11.8,2,8,3.35,69.82,Average
+INT-0848,Olivia Moore,Software Engineering,0.965,0.992,20.9,0,11,4.43,86.12,Excelling
+INT-0849,Owen Lee,Data Science,0.926,0.729,25.1,2,11,4.24,74.24,Average
+INT-0850,Amelia Allen,Marketing,0.995,0.889,12.7,0,8,4.9,88.55,Excelling
+INT-0851,Scarlett Sanchez,Software Engineering,0.964,0.893,20.0,0,19,4.37,80.89,Excelling
+INT-0852,Elijah Scott,Product Management,0.952,0.684,18.4,1,12,3.34,67.04,Average
+INT-0853,Jackson Thompson,Data Science,0.996,0.997,19.7,1,21,4.9,86.82,Excelling
+INT-0854,Lucas Wilson,Software Engineering,0.806,0.435,32.8,9,7,1.22,37.44,Struggling
+INT-0855,Liam Torres,Marketing,0.962,0.945,9.5,1,7,4.54,87.71,Excelling
+INT-0856,Ava Nguyen,Design,0.917,0.663,22.5,2,10,4.03,74.79,Average
+INT-0857,Lucas Hill,Software Engineering,0.76,0.307,29.8,7,5,2.4,42.46,Struggling
+INT-0858,Elizabeth Martin,Product Management,0.827,0.794,18.1,2,3,4.15,74.79,Average
+INT-0859,Liam Hill,Software Engineering,0.992,0.982,23.7,1,18,4.94,89.8,Excelling
+INT-0860,Oliver Taylor,Product Management,0.794,0.403,26.0,8,7,2.3,45.89,Struggling
+INT-0861,Elizabeth Ramirez,Product Management,0.958,0.86,14.4,3,8,4.06,80.03,Excelling
+INT-0862,Liam Wright,Software Engineering,0.934,0.726,31.9,3,8,3.56,69.84,Average
+INT-0863,Victoria Jones,Software Engineering,0.963,0.886,26.2,1,19,4.61,84.52,Excelling
+INT-0864,Emma Flores,Product Management,0.945,0.653,12.2,4,9,3.34,66.41,Average
+INT-0865,Benjamin Scott,Data Science,0.824,0.639,23.8,1,3,3.93,67.52,Average
+INT-0866,Emily Walker,Product Management,0.818,0.511,31.5,9,3,1.3,39.68,Struggling
+INT-0867,Mia Martinez,Software Engineering,0.943,0.757,23.6,1,3,4.11,73.95,Average
+INT-0868,Olivia Wilson,Design,0.95,0.867,18.7,4,7,3.81,74.74,Average
+INT-0869,Alexander Martinez,Product Management,0.998,0.946,12.0,0,14,4.34,90.54,Excelling
+INT-0870,Avery Martinez,Design,0.814,0.351,19.9,9,2,2.17,43.08,Struggling
+INT-0871,Benjamin Robinson,Software Engineering,0.91,0.654,28.5,4,3,3.67,66.25,Average
+INT-0872,Emma Jones,Marketing,0.731,0.323,19.6,7,1,1.71,37.37,Struggling
+INT-0873,Michael Davis,Marketing,0.887,0.725,14.6,2,3,3.37,70.25,Average
+INT-0874,Benjamin Smith,Data Science,0.862,0.714,25.4,1,8,3.27,69.36,Average
+INT-0875,Michael Ramirez,Data Science,0.905,0.651,14.8,1,8,3.55,70.22,Average
+INT-0876,Victoria Torres,Software Engineering,0.853,0.778,28.4,3,5,3.64,72.16,Average
+INT-0877,Benjamin Torres,Product Management,0.968,0.906,14.1,0,16,4.82,86.92,Excelling
+INT-0878,Logan Anderson,Data Science,0.9,0.676,20.4,1,5,4.15,73.02,Average
+INT-0879,Oliver Martin,Software Engineering,0.981,0.922,23.2,0,8,4.46,83.96,Excelling
+INT-0880,Lucas Johnson,Marketing,0.971,0.959,12.7,1,8,4.67,88.87,Excelling
+INT-0881,Isabella Torres,Data Science,0.936,0.711,17.2,3,5,3.67,73.47,Average
+INT-0882,Michael Sanchez,Software Engineering,0.978,0.936,23.5,0,9,4.79,88.71,Excelling
+INT-0883,Avery Smith,Design,0.91,0.624,21.1,1,12,3.38,69.12,Average
+INT-0884,Scarlett Garcia,Design,0.571,0.517,30.6,6,6,1.55,40.05,Struggling
+INT-0885,Victoria Jones,Data Science,0.919,0.681,22.3,4,6,3.5,65.67,Average
+INT-0886,Madison Wilson,Software Engineering,0.655,0.362,32.0,9,5,2.66,43.67,Struggling
+INT-0887,Benjamin Martin,Product Management,0.94,0.754,18.2,3,4,3.32,70.14,Average
+INT-0888,Daniel King,Data Science,0.893,0.697,22.1,1,11,3.66,70.64,Average
+INT-0889,Elizabeth Lewis,Software Engineering,0.621,0.352,32.4,9,3,1.93,36.97,Struggling
+INT-0890,Aria Walker,Data Science,0.916,0.798,21.0,2,4,3.75,73.22,Average
+INT-0891,Emily Nguyen,Data Science,0.994,0.95,18.7,0,5,4.73,89.17,Excelling
+INT-0892,Michael Thompson,Marketing,0.945,0.626,9.3,3,7,3.58,70.45,Average
+INT-0893,Alexander Davis,Data Science,0.829,0.662,22.1,2,13,4.18,73.14,Average
+INT-0894,Abigail Smith,Marketing,0.855,0.637,12.7,3,8,3.96,68.77,Average
+INT-0895,Elijah Lewis,Design,0.877,0.715,22.0,4,5,3.44,67.92,Average
+INT-0896,Levi Nguyen,Data Science,0.956,0.666,16.4,2,6,3.86,74.5,Average
+INT-0897,Ava Perez,Product Management,0.978,0.91,11.9,0,15,4.88,88.16,Excelling
+INT-0898,Sebastian Smith,Design,0.863,0.667,22.3,2,10,3.29,64.11,Average
+INT-0899,Jacob Martinez,Data Science,0.882,0.669,16.5,4,5,3.92,71.61,Average
+INT-0900,Jackson Moore,Data Science,0.982,0.943,14.6,1,19,4.81,90.23,Excelling
+INT-0901,Harper Sanchez,Marketing,0.996,0.964,13.6,1,16,4.45,85.88,Excelling
+INT-0902,Elijah Flores,Marketing,0.938,0.755,11.3,1,3,4.15,74.77,Average
+INT-0903,Benjamin Clark,Product Management,0.825,0.857,23.3,1,4,4.05,77.57,Average
+INT-0904,Elijah Harris,Data Science,0.91,0.708,16.6,1,11,3.98,72.77,Average
+INT-0905,Noah Allen,Design,0.856,0.789,18.5,1,12,3.33,67.46,Average
+INT-0906,Emma Jackson,Software Engineering,0.881,0.69,25.9,1,9,3.86,69.09,Average
+INT-0907,Ella Thomas,Software Engineering,0.905,0.725,25.4,3,3,3.45,69.52,Average
+INT-0908,Lucas Jones,Marketing,0.994,0.953,10.9,1,20,4.33,86.35,Excelling
+INT-0909,Jacob Ramirez,Software Engineering,0.898,0.846,27.6,3,8,4.12,79.97,Average
+INT-0910,Liam Garcia,Software Engineering,0.918,0.696,25.5,3,11,3.57,64.15,Average
+INT-0911,Isabella Allen,Software Engineering,0.902,0.802,23.0,4,12,4.14,78.32,Average
+INT-0912,Elizabeth Gonzalez,Software Engineering,0.896,0.622,29.1,4,4,3.3,61.88,Average
+INT-0913,Isabella Gonzalez,Software Engineering,0.922,0.641,27.9,1,3,3.99,69.03,Average
+INT-0914,Ella Hernandez,Design,0.943,0.831,18.3,1,9,4.25,76.97,Average
+INT-0915,Noah King,Software Engineering,0.964,0.928,23.2,1,11,4.54,86.09,Excelling
+INT-0916,Jack Brown,Product Management,0.891,0.845,16.3,3,6,4.25,75.46,Average
+INT-0917,Jack Jackson,Product Management,0.891,0.873,11.7,2,4,3.5,77.56,Average
+INT-0918,Oliver King,Design,0.852,0.797,19.7,4,12,3.48,67.51,Average
+INT-0919,Mason Gonzalez,Software Engineering,0.899,0.668,24.3,1,9,3.45,64.6,Average
+INT-0920,Emily Jackson,Design,0.955,0.82,20.4,3,6,3.74,72.7,Average
+INT-0921,Mia Smith,Data Science,0.897,0.815,21.4,4,5,4.06,74.25,Average
+INT-0922,Daniel Miller,Marketing,0.745,0.51,26.4,6,6,3.12,56.43,Average
+INT-0923,Elizabeth Lee,Marketing,0.992,0.967,9.1,0,17,4.49,91.95,Excelling
+INT-0924,Amelia Smith,Product Management,0.665,0.387,26.7,5,7,1.97,40.19,Struggling
+INT-0925,Benjamin Miller,Software Engineering,0.841,0.739,23.1,1,9,3.74,71.02,Average
+INT-0926,Amelia Lee,Product Management,0.847,0.835,14.1,1,11,4.11,79.33,Average
+INT-0927,Evelyn Lewis,Data Science,0.995,0.973,20.0,0,14,4.59,87.78,Excelling
+INT-0928,Elizabeth Allen,Product Management,0.955,0.739,15.4,4,6,3.46,71.39,Average
+INT-0929,Levi Wright,Design,0.74,0.603,28.8,8,1,2.02,48.76,Struggling
+INT-0930,Jack Sanchez,Software Engineering,0.72,0.444,43.2,9,4,1.58,36.93,Struggling
+INT-0931,Mia Wright,Design,0.894,0.831,21.1,3,7,4.01,73.51,Average
+INT-0932,Elijah Wilson,Software Engineering,0.836,0.807,28.6,4,13,3.75,71.65,Average
+INT-0933,James Johnson,Software Engineering,0.949,0.634,28.0,2,4,4.1,72.38,Average
+INT-0934,Isabella Williams,Software Engineering,0.871,0.761,28.3,2,6,3.36,66.96,Average
+INT-0935,Abigail Sanchez,Software Engineering,0.707,0.529,42.6,8,1,3.03,46.98,Struggling
+INT-0936,Elijah Johnson,Marketing,0.987,0.927,9.2,0,21,4.3,85.48,Excelling
+INT-0937,Oliver Ramirez,Software Engineering,0.888,0.72,29.0,1,13,3.44,71.29,Average
+INT-0938,Avery Sanchez,Software Engineering,0.905,0.736,27.1,1,13,4.24,77.36,Average
+INT-0939,Elizabeth Lopez,Design,0.939,0.879,16.9,2,10,4.18,79.76,Average
+INT-0940,Ava King,Product Management,0.96,1.0,9.8,1,5,4.5,90.04,Excelling
+INT-0941,Victoria Anderson,Product Management,0.948,0.839,14.7,3,8,4.13,80.36,Excelling
+INT-0942,Mateo Anderson,Design,0.992,0.952,12.3,1,10,4.51,90.64,Excelling
+INT-0943,Emily Garcia,Product Management,0.886,0.63,16.6,4,3,3.9,65.46,Average
+INT-0944,Abigail Thompson,Software Engineering,0.8,0.608,35.6,9,4,1.58,43.26,Struggling
+INT-0945,Alexander Anderson,Data Science,0.966,0.963,18.2,1,16,4.66,83.9,Excelling
+INT-0946,Elizabeth Scott,Product Management,0.84,0.726,18.1,3,6,3.32,66.08,Average
+INT-0947,Mia Anderson,Software Engineering,0.561,0.469,36.5,9,6,2.97,48.69,Struggling
+INT-0948,Noah Lee,Marketing,0.995,0.991,13.1,0,14,4.37,87.33,Excelling
+INT-0949,Charlotte Perez,Software Engineering,0.883,0.706,24.4,4,7,3.68,65.98,Average
+INT-0950,Evelyn King,Software Engineering,0.843,0.799,22.7,4,3,3.77,72.56,Average
+INT-0951,Lucas Brown,Data Science,0.865,0.774,21.1,1,13,3.28,70.25,Average
+INT-0952,Sofia Lewis,Marketing,0.83,0.831,5.6,1,6,4.03,76.5,Average
+INT-0953,Logan Wright,Marketing,0.835,0.808,16.7,2,9,3.37,70.22,Average
+INT-0954,Elijah Thomas,Marketing,0.922,0.839,10.9,2,11,3.53,75.82,Average
+INT-0955,Mateo Robinson,Software Engineering,0.914,0.628,24.1,2,7,4.0,71.04,Average
+INT-0956,Mason Johnson,Software Engineering,0.642,0.546,38.9,10,3,2.32,43.83,Struggling
+INT-0957,Charlotte Brown,Design,0.958,0.753,18.4,1,7,4.23,75.83,Average
+INT-0958,Jacob Harris,Marketing,0.963,0.886,9.1,0,8,4.96,92.79,Excelling
+INT-0959,Jackson Hernandez,Software Engineering,0.906,0.745,19.9,3,4,3.3,68.16,Average
+INT-0960,Sophia Walker,Product Management,0.99,0.917,12.6,0,14,4.51,87.33,Excelling
+INT-0961,James Hill,Software Engineering,0.923,0.657,28.2,3,3,4.17,72.17,Average
+INT-0962,Charlotte Walker,Data Science,0.915,0.728,28.2,4,3,3.96,67.72,Average
+INT-0963,Sophia Scott,Software Engineering,0.859,0.879,24.2,3,9,4.03,77.2,Average
+INT-0964,Michael Brown,Product Management,0.87,0.633,9.6,3,8,3.23,61.84,Average
+INT-0965,Sophia Smith,Marketing,0.927,0.76,17.0,1,9,4.12,76.35,Average
+INT-0966,Charlotte Perez,Software Engineering,0.853,0.736,25.4,1,9,3.28,70.41,Average
+INT-0967,Abigail Perez,Design,0.851,0.86,19.9,1,5,3.67,73.44,Average
+INT-0968,Logan Rodriguez,Data Science,0.982,0.992,21.2,1,20,4.3,82.92,Excelling
+INT-0969,Jacob Rodriguez,Software Engineering,0.946,0.656,27.2,3,3,3.31,69.07,Average
+INT-0970,Amelia Martinez,Software Engineering,0.951,0.761,26.5,4,13,3.78,69.67,Average
+INT-0971,Daniel Davis,Software Engineering,0.55,0.559,36.9,10,5,1.38,34.89,Struggling
+INT-0972,Daniel Thomas,Software Engineering,0.948,0.674,21.1,2,10,3.93,74.81,Average
+INT-0973,Jacob Clark,Marketing,0.905,0.663,17.3,4,5,4.01,68.3,Average
+INT-0974,Victoria Brown,Product Management,0.885,0.776,17.5,4,4,3.39,73.25,Average
+INT-0975,Daniel Jackson,Data Science,0.997,0.895,19.1,1,13,4.61,86.08,Excelling
+INT-0976,Mateo Hill,Software Engineering,0.79,0.466,29.9,10,6,2.33,48.38,Struggling
+INT-0977,James Harris,Software Engineering,0.955,0.777,25.6,4,10,3.82,73.35,Average
+INT-0978,Mason Jackson,Software Engineering,0.901,0.863,30.3,3,3,4.15,79.49,Average
+INT-0979,Mateo Martinez,Data Science,0.894,0.825,20.3,1,9,4.12,76.11,Average
+INT-0980,Madison Jones,Product Management,0.891,0.804,17.6,4,7,3.47,70.35,Average
+INT-0981,Scarlett King,Software Engineering,0.867,0.627,26.2,3,5,3.58,60.89,Average
+INT-0982,Madison Lee,Product Management,0.881,0.862,16.1,4,11,3.9,78.62,Average
+INT-0983,Harper Perez,Design,0.722,0.392,26.4,11,3,1.79,39.27,Struggling
+INT-0984,Victoria Anderson,Data Science,0.939,0.75,22.3,3,5,3.95,71.6,Average
+INT-0985,Scarlett Ramirez,Product Management,0.857,0.868,15.3,3,6,3.86,73.32,Average
+INT-0986,Sophia Young,Marketing,0.848,0.658,10.8,1,9,4.14,73.39,Average
+INT-0987,Mia Martinez,Marketing,0.857,0.63,14.8,1,12,3.34,69.2,Average
+INT-0988,Isabella Wilson,Data Science,0.864,0.65,13.9,4,4,3.32,64.95,Average
+INT-0989,Charlotte Harris,Data Science,0.97,0.883,16.8,0,5,4.46,83.12,Excelling
+INT-0990,Liam Wright,Software Engineering,0.978,0.924,23.1,1,5,4.71,84.56,Excelling
+INT-0991,Sophia Lee,Software Engineering,0.986,0.888,24.2,1,21,4.74,87.86,Excelling
+INT-0992,Mason Williams,Software Engineering,0.896,0.806,27.4,3,5,3.81,71.71,Average
+INT-0993,Aria Hernandez,Marketing,0.846,0.734,9.8,4,6,3.63,69.87,Average
+INT-0994,Aria White,Software Engineering,0.878,0.674,29.1,3,3,4.16,72.68,Average
+INT-0995,Evelyn Brown,Design,0.968,0.989,11.7,1,18,4.89,92.61,Excelling
+INT-0996,Jacob Nguyen,Product Management,0.878,0.682,15.8,3,4,4.0,70.87,Average
+INT-0997,Levi Hill,Data Science,0.987,0.981,15.8,1,20,4.46,86.39,Excelling
+INT-0998,Mateo Flores,Software Engineering,0.961,0.99,20.5,1,13,4.38,89.46,Excelling
+INT-0999,Victoria Allen,Design,0.855,0.838,15.1,1,4,3.76,73.76,Average
+INT-1000,Mateo Williams,Product Management,0.9,0.726,14.4,3,13,3.93,72.68,Average

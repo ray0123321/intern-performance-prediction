@@ -1,0 +1,36 @@
+{
+    "best_model_name": "XGBoost Regressor",
+    "rf": {
+        "mae": 1.8542836708047505,
+        "rmse": 2.3739020388807814,
+        "r2": 0.9565861282278305
+    },
+    "xgb": {
+        "mae": 1.817144857788086,
+        "rmse": 2.276580083116312,
+        "r2": 0.9600728054072836
+    },
+    "features": [
+        "Attendance_Rate",
+        "Task_Completion_Rate",
+        "Average_Task_Completion_Time",
+        "Missed_Deadlines",
+        "Support_Tickets_Raised",
+        "Feedback_Rating",
+        "Department_Design",
+        "Department_Marketing",
+        "Department_Product Management",
+        "Department_Software Engineering"
+    ],
+    "num_features": [
+        "Attendance_Rate",
+        "Task_Completion_Rate",
+        "Average_Task_Completion_Time",
+        "Missed_Deadlines",
+        "Support_Tickets_Raised",
+        "Feedback_Rating"
+    ],
+    "cat_features": [
+        "Department"
+    ]
+}
